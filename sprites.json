@@ -2,2521 +2,4504 @@
   "abigail": {
     "name": "Abigail",
     "author": "Fish_waffle64",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Female"
+    ]
   },
   "adol": {
     "name": "Adol",
     "author": "Yuushia",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Ys",
+      "Male"
+    ]
   },
   "adventure-2600": {
     "name": "Adventure 2600",
     "author": "Purple Peak",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Atari"
+    ]
   },
   "aggretsuko": {
     "name": "Aggretsuko",
     "author": "skovacs1",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Cartoon",
+      "Animal",
+      "Female"
+    ]
   },
   "agrias": {
     "name": "Agrias",
     "author": "Tux",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Final Fantasy",
+      "Female"
+    ]
   },
   "alcoon": {
     "name": "Alcoon",
     "author": "Wuffie",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Super Metroid",
+      "Enemy"
+    ]
   },
   "alex": {
     "name": "Alex",
     "author": "Fish_waffle64",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Minecraft",
+      "Female"
+    ]
   },
   "alice": {
     "name": "Alice",
     "author": "Artheau",
     "version": 1,
+    "tags": [
+      "Female"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "angel": {
     "name": "Angel",
     "author": "NO_Body_The_Dragon",
     "version": 1,
+    "tags": [
+      "Lilo and Stitch",
+      "Disney",
+      "Female"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "angry-video-game-nerd": {
     "name": "Angry Video Game Nerd",
     "author": "ABOhiccups",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality",
+      "Male"
+    ]
   },
   "anna-lavellan": {
     "name": "AnnaLavellan",
     "author": "AnnaLavellan",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "arcane": {
     "name": "Arcane",
     "author": "MM102",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "archen": {
     "name": "Archen",
     "author": "Vonyee",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "arctic-artemis": {
     "name": "ArcticArtemisFox",
     "author": "Chew Terr",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "arcturus-chusky": {
     "name": "ArcturusChusky",
     "author": "Drieky",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "aria": {
     "name": "Aria",
     "author": "Maya Neko Comics",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Female",
+      "Personality"
+    ]
   },
   "ark": {
     "name": "Ark (Cape)",
     "author": "wzl",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Terranigma",
+      "Male"
+    ]
   },
   "ark-dorana": {
     "name": "Ark (No Cape)",
     "author": "Dorana",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Terranigma",
+      "Male"
+    ]
   },
   "arrghus": {
     "name": "Arrghus",
     "author": "kan",
-    "version": 3
+    "version": 3,
+    "tags": [
+      "Male",
+      "Legend of Zelda",
+      "ALTTP NPC",
+      "Boss"
+    ]
   },
   "astor": {
     "name": "Astor",
     "author": "Herowho",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Villain",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "astronaut": {
     "name": "Astronaut",
     "author": "Malmo",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "IRL"
+    ]
   },
   "asuna": {
     "name": "Asuna",
     "author": "Natsuru Kiyohoshi",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Female",
+      "Sword Art Online"
+    ]
   },
   "axolotl": {
     "name": "Axolotl",
     "author": "The_Nalox & Chika9516",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Animal"
+    ]
   },
   "baba": {
     "name": "Baba",
     "author": "malmo",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Baba is You"
+    ]
   },
   "baby-fro-mocha": {
     "name": "Baby Fro",
     "author": "MochaJones10",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Male"
+    ]
   },
   "badeline": {
     "name": "Badeline",
     "author": "Jam",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Celeste",
+      "Female"
+    ]
   },
   "bananas-in-pyjamas": {
     "name": "Bananas In Pyjamas",
     "author": "codemann8",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Cartoon"
+    ]
   },
   "bandit": {
     "name": "Bandit",
     "author": "Fenrika",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Mario"
+    ]
   },
   "batman": {
     "name": "Batman",
     "author": "Ninjakauz",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Superhero",
+      "Male",
+      "DC Comics"
+    ]
   },
   "bavarian-link": {
     "name": "Bavarian Link",
     "author": "The_Nalox",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "ALTTP",
+      "Link"
+    ]
   },
   "beau": {
     "name": "Beau",
     "author": "Achy",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Animal Crossing",
+      "Male",
+      "Animal"
+    ]
   },
   "bee": {
     "name": "Bee",
     "author": "TarThoron",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "ALTTP",
+      "NPC",
+      "Animal"
+    ]
   },
   "bewp": {
     "name": "Bewp",
     "author": "Valechec",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Animal",
+      "Streamer",
+      "Personality"
+    ]
   },
   "bigkey": {
     "name": "Big Key",
     "author": "kan",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Legend of Zelda"
+    ]
   },
   "birb": {
     "name": "Birb",
     "author": "Dr. Deadrewski",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Bird",
+      "Animal",
+      "Streamer"
+    ]
   },
   "birb-of-paradise": {
     "name": "Birb of Paradise",
     "author": "Dr. Deadrewski",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality",
+      "Animal",
+      "Bird"
+    ]
   },
   "birdfruit": {
     "name": "Birdfruit",
     "author": "karafruit",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Animal",
+      "Personality",
+      "Bird"
+    ]
   },
   "birdo": {
     "name": "Birdo",
     "author": "BlackTycoon",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Female",
+      "Mario"
+    ]
   },
   "blackmage": {
     "name": "Black Mage",
     "author": "TheRedMage",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Final Fantasy"
+    ]
   },
   "blacksmithlink": {
     "name": "Blacksmith Link",
     "author": "Glan",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda",
+      "ALTTP NPC"
+    ]
   },
   "blazer": {
     "name": "Blazer",
     "author": "Herowho",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male"
+    ]
   },
   "blossom": {
     "name": "Blossom",
     "author": "Artheau",
     "version": 1,
+    "tags": [
+      "Female",
+      "Powerpuff Girls",
+      "Superhero",
+      "Cartoon Network"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "blue": {
     "name": "Blue",
     "author": "WiipartyU",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Pokemon",
+      "Male"
+    ]
   },
   "bob": {
     "name": "Bob",
     "author": "kan",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Randomizer",
+      "ALTTP NPC",
+      "Legend of Zelda"
+    ]
   },
   "bobross": {
     "name": "Bob Ross",
     "author": "CaptainApathy",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male",
+      "Personality"
+    ]
   },
   "boco": {
     "name": "Boco the Chocobo",
     "author": "TarThoron",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Final Fantasy",
+      "Animal"
+    ]
   },
   "bomberman": {
     "name": "Bomberman",
     "author": "H.E.L.P.e.R.Mod2",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Bomberman"
+    ]
   },
   "boo": {
     "name": "Boo",
     "author": "Zarby89",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Mario",
+      "Ghost"
+    ]
   },
   "boo-two": {
     "name": "Boo 2",
     "author": "Achy",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Mario",
+      "Ghost"
+    ]
   },
   "bottle_o_goo": {
     "name": "Bottle o' Goo",
     "author": "Fish_waffle64",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Legend of Zelda"
+    ]
   },
   "botw-link": {
     "name": "BotW Link",
     "author": "Pasta La Vista",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Legend of Zelda",
+      "Male"
+    ]
   },
   "botw-zelda": {
     "name": "BotW Zelda",
     "author": "Roo",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Legend of Zelda",
+      "Female"
+    ]
   },
   "bowser": {
     "name": "Bowser",
     "author": "Artheau",
     "version": 1,
+    "tags": [
+      "Male",
+      "Mario",
+      "Villain"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "bowsette": {
     "name": "Bowsette",
     "author": "Sarah Shinespark",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Mario",
+      "Female",
+      "Villain"
+    ]
   },
   "bowsette_red": {
     "name": "Bowsette (Red)",
     "author": "Sarah Shinespark",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Mario",
+      "Female",
+      "Villain"
+    ]
   },
   "branch": {
     "name": "Branch",
     "author": "cbass601",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Trolls",
+      "Male"
+    ]
   },
   "brian": {
     "name": "Brian",
     "author": "Herowho",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Quest",
+      "Male"
+    ]
   },
   "broccoli": {
     "name": "Broccoli",
     "author": "kan",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Legend of Zelda",
+      "ALTTP NPC"
+    ]
   },
   "bronzor": {
     "name": "Bronzor",
     "author": "kan",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "bsboy": {
     "name": "B.S. Boy",
     "author": "InTheBeef",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "bsgirl": {
     "name": "B.S. Girl",
     "author": "InTheBeef",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Female",
+      "Legend of Zelda"
+    ]
   },
   "bubblen": {
     "name": "Bubblen",
     "author": "NO Body the Dragon",
     "version": 1,
+    "tags": [
+      "Bubble Bobble"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "bubbles": {
     "name": "Bubbles",
     "author": "Artheau",
     "version": 1,
+    "tags": [
+      "Female",
+      "Superhero",
+      "Powerpuff Girls",
+      "Cartoon Network"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "bullet_bill": {
     "name": "Bullet Bill",
     "author": "Artheau",
     "version": 1,
+    "tags": [
+      "Mario"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "buttercup": {
     "name": "Buttercup",
     "author": "Artheau",
     "version": 1,
+    "tags": [
+      "Female",
+      "Superhero",
+      "Powerpuff Girls",
+      "Cartoon Network"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "cactuar": {
     "name": "Cactuar",
     "author": "RyuTech",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Final Fantasy"
+    ]
   },
   "cadence": {
     "name": "Cadence",
     "author": "Fish_waffle64",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Crypt of the Necrodancer",
+      "Cadence of Hyrule",
+      "Female"
+    ]
   },
   "casual-zelda": {
     "name": "Casual Zelda",
     "author": "Fish_waffle64",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Female",
+      "Legend of Zelda"
+    ]
   },
   "cat": {
     "name": "Marvin the Cat",
     "author": "Fish_waffle64",
-    "version": 3
+    "version": 3,
+    "tags": [
+      "Personality",
+      "Animal",
+      "Male",
+      "Cat"
+    ]
   },
   "catboo": {
     "name": "Cat Boo",
     "author": "JaySee87",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Mario",
+      "Ghost",
+      "Cat"
+    ]
   },
   "catgirl-hidari": {
     "name": "Catgirl (Hidari)",
     "author": "Hidari",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "cdilink": {
     "name": "CD-i Link",
     "author": "SnipSlum",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "celes": {
     "name": "Celes",
     "author": "Deagans",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Final Fantasy",
+      "Female"
+    ]
   },
   "centaur-enos": {
     "name": "Centaur Enos",
     "author": "Ziusudra",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male",
+      "Personality"
+    ]
   },
   "charizard": {
     "name": "Charizard",
     "author": "Charmander106",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "cheepcheep": {
     "name": "Cheep Cheep",
     "author": "Faw",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Mario",
+      "Fish"
+    ]
   },
   "chef-pepper": {
     "name": "Chef Pepper",
     "author": "MiraPoix",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "BurgerTime",
+      "Male"
+    ]
   },
   "chibity": {
     "name": "Chibity",
     "author": "Ecyro",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "chrizzz": {
     "name": "Chrizzz",
     "author": "Chrizzz",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Personality"
+    ]
   },
   "cinna": {
     "name": "Cinna",
     "author": "norskmatty",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Personality"
+    ]
   },
   "cirno": {
     "name": "Cirno",
     "author": "Achy",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Touhou Project",
+      "Female"
+    ]
   },
   "clifford": {
     "name": "Clifford",
     "author": "PlaguedOne",
     "version": 2,
+    "tags": [
+      "Animal",
+      "Dog"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "clippy": {
     "name": "Clippy",
     "author": "PlaguedOne",
     "version": 1,
+    "tags": [
+      "Personality"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "cloud": {
     "name": "Cloud",
     "author": "FedoraFriday",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male",
+      "Final Fantasy"
+    ]
   },
   "clyde": {
     "name": "Clyde",
     "author": "Artheau",
     "version": 1,
+    "tags": [
+      "Pac-man",
+      "Namco",
+      "Ghost"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "conker": {
     "name": "Conker",
     "author": "Charmander106/SePH",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Rare",
+      "Animal"
+    ]
   },
   "conker-neo": {
     "name": "Conker Neo",
     "author": "Erock Kerberos Chew",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Rare",
+      "Animal"
+    ]
   },
   "cool-90s-bun": {
     "name": "Cool 90s Bun",
     "author": "Gwenegade",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link"
+    ]
   },
   "cool-90s-link": {
     "name": "Cool 90s Link",
     "author": "Gwenegade",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link"
+    ]
   },
   "cornelius": {
     "name": "Cornelius",
     "author": "Lori",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Odin Sphere",
+      "Male"
+    ]
   },
   "corona": {
     "name": "Corona",
     "author": "Herowho",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "King's Quest",
+      "Male"
+    ]
   },
   "cousin-knol": {
     "name": "Cousin Knol",
     "author": "Tryford",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link"
+    ]
   },
   "crewmate": {
     "name": "Crewmate",
     "author": "Fish_waffle64",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Among Us"
+    ]
   },
   "crono": {
     "name": "Crono",
     "author": "Dr. Deadrewski",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Male",
+      "Chrono Trigger"
+    ]
   },
   "cucco": {
     "name": "Cucco",
     "author": "Minnie Trethewey",
-    "version": 3
+    "version": 3,
+    "tags": [
+      "Legend of Zelda",
+      "ALTTP NPC",
+      "Bird"
+    ]
   },
   "cursor": {
     "name": "Cursor",
     "author": "PlaguedOne",
     "version": 2,
+    "tags": [
+      "Personality"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "d_owls": {
     "name": "D.Owls",
     "author": "D.Owls",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Personality",
+      "Male"
+    ]
   },
   "dark-link-z2": {
     "name": "Dark Link (Zelda 2)",
     "author": "Wild Fang",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "dark-matter": {
     "name": "Dark Matter",
     "author": "Lougaroc",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Kirby"
+    ]
   },
   "dark-panda": {
     "name": "Dark Panda",
     "author": "MM102",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "darklink-tunic": {
     "name": "Dark Link (Tunic)",
     "author": "Damon",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "darkswatchy": {
     "name": "Dark Swatchy",
     "author": "Minnie Trethewey",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "deadpool": {
     "name": "Deadpool (SirCzah)",
     "author": "SirCzah",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Superhero",
+      "Marvel",
+      "Male"
+    ]
   },
   "deadpool-mythic": {
     "name": "Deadpool (Mythic)",
     "author": "Mythic",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Superhero",
+      "Marvel",
+      "Male"
+    ]
   },
   "deadrock": {
     "name": "Deadrock",
     "author": "Glan",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Legend of Zelda",
+      "ALTTP NPC"
+    ]
   },
   "decidueye": {
     "name": "Decidueye",
     "author": "Achy",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Pokemon",
+      "Bird"
+    ]
   },
   "dekar": {
     "name": "Dekar",
     "author": "The3X",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male",
+      "Lufia"
+    ]
   },
   "dennsen86": {
     "name": "Dennsen86",
     "author": "Bonzaibier",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male",
+      "Personality"
+    ]
   },
   "diddy-kong": {
     "name": "Diddy Kong",
     "author": "copybookpizza10",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Donkey Kong",
+      "Male",
+      "Monkey"
+    ]
   },
   "digdug": {
     "name": "Dig Dug",
     "author": "kan",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Dig Dug"
+    ]
   },
   "dipper": {
     "name": "Dipper",
     "author": "Sharpefern",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Gravity Falls",
+      "Male"
+    ]
   },
   "discord-mlp": {
     "name": "Discord",
     "author": "JerryEris",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "My Little Pony",
+      "Male"
+    ]
   },
   "dot_lvl": {
     "name": "Dot_lvl",
     "author": "happytoaster",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "dragonair": {
     "name": "Dragonair",
     "author": "Drieky",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "dragonite": {
     "name": "Dragonite",
     "author": "Fish_waffle64",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "drak": {
     "name": "Drak",
     "author": "chpringles",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "drake": {
     "name": "Drake The Dragon",
     "author": "NO Body The Dragon",
     "version": 2,
+    "tags": [
+      "Personality",
+      "Male"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "drawcia": {
     "name": "Drawcia",
     "author": "Plouni",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Kirby",
+      "Villain",
+      "Female"
+    ]
   },
   "eevee": {
     "name": "Eevee",
     "author": "Drieky",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "eggplant": {
     "name": "Eggplant",
     "author": "PlaguedOne",
     "version": 1,
+    "tags": [
+      "Emoji"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "eirika": {
     "name": "Eirika",
     "author": "Lougaroc",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Fire Emblem",
+      "Female"
+    ]
   },
   "elfilin": {
     "name": "Elfilin",
     "author": "Plouni",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Kirby"
+    ]
   },
   "ema-skye": {
     "name": "Ema Skye",
     "author": "Linlinlin",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Phoenix Wright",
+      "Female"
+    ]
   },
   "espeon": {
     "name": "Espeon",
     "author": "Drieky",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "ezlo": {
     "name": "Ezlo",
     "author": "cbass601",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Legend of Zelda",
+      "Male"
+    ]
   },
   "fi": {
     "name": "Fi",
     "author": "Lougaroc",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Legend of Zelda",
+      "Female",
+      "Skyward Sword"
+    ]
   },
   "fierce-deity-link": {
     "name": "Fierce Deity Link",
     "author": "Jeffreygriggs2",
-    "version": 3
+    "version": 3,
+    "tags": [
+      "Link",
+      "Legend of Zelda",
+      "Male"
+    ]
   },
   "finn": {
     "name": "Finn Merten",
     "author": "Devan2002",
-    "version": 3
+    "version": 3,
+    "tags": [
+      "Cartoon Network",
+      "Male"
+    ]
   },
   "finny_bear": {
     "name": "Finny Bear",
     "author": "skovacs1",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Animal",
+      "Personality"
+    ]
   },
   "fish_floodgate": {
     "name": "Floodgate Fish",
     "author": "Delphi1024",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Legend of Zelda",
+      "ALTTP NPC",
+      "Animal"
+    ]
   },
   "flareon": {
     "name": "Flareon",
     "author": "Drieky",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "flavor_guy": {
     "name": "Flavor Guy",
     "author": "PlaguedOne",
     "version": 1,
+    "tags": [
+      "Personality",
+      "Male"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "fourswordslink": {
     "name": "Four Swords Link",
     "author": "Minnie Trethewey",
-    "version": 3
+    "version": 3,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "foxlink": {
     "name": "Fox Link",
     "author": "InTheBeef",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Animal"
+    ]
   },
   "fransen": {
     "name": "Fransen",
     "author": "Distelschweif",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "freya": {
     "name": "Freya Crescent",
     "author": "Demoncraze",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Final Fantasy",
+      "Female"
+    ]
   },
   "frisk": {
     "name": "Frisk",
     "author": "TobyFox/MisterKerr",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Undertale"
+    ]
   },
   "froglink": {
     "name": "Frog Link",
     "author": "Minnie Trethewey",
-    "version": 4
+    "version": 4,
+    "tags": [
+      "Link",
+      "Animal"
+    ]
   },
   "fujin": {
     "name": "Fujin",
     "author": "FujinAkari",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Final Fantasy"
+    ]
   },
   "future_trunks": {
     "name": "Future Trunks",
     "author": "Merciter",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Dragonball",
+      "Male"
+    ]
   },
   "gamer": {
     "name": "Gamer",
     "author": "InTheBeef",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Link",
+      "Male"
+    ]
   },
   "gametal": {
     "name": "GaMetal",
     "author": "TheRedMage and Mirby",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality",
+      "Male"
+    ]
   },
   "ganon": {
     "name": "Mini Ganon",
     "author": "atth3h3art0fwinter",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Villain",
+      "ALTTP NPC",
+      "Male",
+      "Legend of Zelda",
+      "Boss"
+    ]
   },
   "ganondorf": {
     "name": "Ganondorf",
     "author": "Fish_waffle64",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Villain",
+      "ALTTP NPC",
+      "Male",
+      "Legend of Zelda",
+      "Boss"
+    ]
   },
   "garfield": {
     "name": "Garfield",
     "author": "Fwiller",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Male",
+      "Animal"
+    ]
   },
   "garnet": {
     "name": "Garnet",
     "author": "Artheau",
     "version": 1,
+    "tags": [
+      "Female",
+      "Cartoon Network"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "garomaster": {
     "name": "Garo Master",
     "author": "Herowho",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Legend of Zelda"
+    ]
   },
   "gbc-link": {
     "name": "GBC Link",
     "author": "skovacs1",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "geno": {
     "name": "Geno",
     "author": "FedoraFriday",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Mario",
+      "Male"
+    ]
   },
   "gina_lestrade": {
     "name": "Gina Lestrade",
     "author": "PikminWarrior",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Ace Attorney",
+      "Female"
+    ]
   },
   "gliitchwiitch": {
     "name": "GliitchWiitch",
     "author": "Ivy-IV",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Female",
+      "Personality",
+      "Streamer"
+    ]
   },
   "glove-color-link": {
     "name": "Glove Color Link",
     "author": "Wild Fang",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "go-mode": {
     "name": "Go Mode",
     "author": "Zero Meaning",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "ALTTP"
+    ]
   },
   "gobli": {
     "name": "Gobli",
     "author": "Lantis",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male"
+    ]
   },
   "goemon": {
     "name": "Goemon",
     "author": "norskmatty",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Goemon"
+    ]
   },
   "gooey": {
     "name": "Gooey",
     "author": "Lougaroc",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Kirby"
+    ]
   },
   "goomba": {
     "name": "Goomba",
     "author": "SirCzah",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Mario"
+    ]
   },
   "goose": {
     "name": "Goose",
     "author": "Jam",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Bird",
+      "Animal"
+    ]
   },
   "graalian-noob": {
     "name": "Graalian Noob",
     "author": "EGamer2",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Graal",
+      "Male"
+    ]
   },
   "grandpoobear": {
     "name": "GrandPOOBear",
     "author": "proximitysound",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Personality",
+      "Streamer",
+      "Animal",
+      "Male"
+    ]
   },
   "gretis": {
     "name": "Gretis",
     "author": "SnakeGrunger",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male",
+      "Personality",
+      "Streamer"
+    ]
   },
   "growlithe": {
     "name": "Growlithe",
     "author": "Drieky",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "grunclestan": {
     "name": "Gruncle Stan",
     "author": "SirCzah",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Disney",
+      "Male"
+    ]
   },
   "guandar": {
     "name": "Guandar",
     "author": "MoeChicken",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Chrono Trigger",
+      "Enemy"
+    ]
   },
   "guiz": {
     "name": "Guiz",
     "author": "GuizDP",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Personality",
+      "Streamer",
+      "Male"
+    ]
   },
   "hainz_the_blahaj": {
     "name": "Hainz the Blahaj",
     "author": "Nekoni_Hoozuki",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "IKEA",
+      "Animal"
+    ]
   },
   "hamtaro": {
     "name": "Hamtaro",
     "author": "NO Body the Dragon",
     "version": 1,
+    "tags": [
+      "Hamtaro"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "hanna": {
     "name": "Hanna",
     "author": "Maya-Neko",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Female",
+      "Personality"
+    ]
   },
   "hardhat_beetle": {
     "name": "Hardhat Beetle",
     "author": "Artheau",
     "version": 1,
+    "tags": [
+      "ALTTP NPC",
+      "Legend of Zelda"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "hat-kid": {
     "name": "Hat Kid",
     "author": "skovacs1",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Female",
+      "A Hat in Time"
+    ]
   },
   "head-link": {
     "name": "Head Link",
     "author": "TarThoron",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "ALTTP",
+      "Link",
+      "Male"
+    ]
   },
   "headlesslink": {
     "name": "Headless Link",
     "author": "kan",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "heem": {
     "name": "Heem",
     "author": "Xonmean",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "hello_kitty": {
     "name": "Hello Kitty",
     "author": "qeeen",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Female",
+      "Cat",
+      "Animal"
+    ]
   },
   "hero-of-awakening": {
     "name": "Hero of Awakening",
     "author": "Vonyee",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Link",
+      "Male"
+    ]
   },
   "hero-of-hyrule": {
     "name": "Hero of Hyrule",
     "author": "Vonyee",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Link",
+      "Male"
+    ]
   },
   "hint_tile": {
     "name": "Hint Tile",
     "author": "PlaguedOne",
     "version": 1,
+    "tags": [
+      "ALTTP NPC"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "hoarder-bush": {
     "name": "Hoarder (Bush)",
     "author": "Restomak",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "ALTTP NPC",
+      "Legend of Zelda"
+    ]
   },
   "hoarder-pot": {
     "name": "Hoarder (Pot)",
     "author": "Restomak",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "ALTTP NPC",
+      "Legend of Zelda"
+    ]
   },
   "hoarder-rock": {
     "name": "Hoarder (Rock)",
     "author": "Restomak",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "ALTTP NPC",
+      "Legend of Zelda"
+    ]
   },
   "hollow-knight": {
     "name": "Hollow Knight",
     "author": "Chew_Terr",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Hollow Knight"
+    ]
   },
   "hollow-knight-winter": {
     "name": "Hollow Knight (Malmo/Winter)",
     "author": "Malmo and Atth3h3art0fwinter",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Hollow Knight"
+    ]
   },
   "homer": {
     "name": "Homer Simpson",
     "author": "Fwiller",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Simpsons",
+      "Male"
+    ]
   },
   "hornet": {
     "name": "Hornet",
     "author": "Spiffy",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Hollow Knight",
+      "Female"
+    ]
   },
   "horse": {
     "name": "Horseman",
     "author": "FedoraFriday",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Horse"
+    ]
   },
   "hotdog": {
     "name": "Hotdog",
     "author": "Xag & Tylo",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Food"
+    ]
   },
   "hyruleknight": {
     "name": "Hyrule Knight",
     "author": "InTheBeef",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "ALTTP NPC",
+      "Legend of Zelda"
+    ]
   },
   "ignignokt": {
     "name": "Ignignokt",
     "author": "kan",
-    "version": 3
+    "version": 3,
+    "tags": [
+      "Male",
+      "Alien",
+      "Cartoon Network",
+      "Aqua Teen Hunger Force"
+    ]
   },
   "imani": {
     "name": "Imani",
     "author": "Bean",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "informant_woman": {
     "name": "Informant Woman",
     "author": "Herowho",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "ALTTP NPC",
+      "Female",
+      "Legend of Zelda"
+    ]
   },
   "inkling": {
     "name": "Inkling",
     "author": "RyuTech",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Splatoon"
+    ]
   },
   "invisibleman": {
     "name": "Invisible Link",
     "author": "Minnie Trethewey",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "isabelle": {
     "name": "Isabelle",
     "author": "pholyn",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Animal Crossing",
+      "Female",
+      "Animal"
+    ]
   },
   "jack-frost": {
     "name": "Jack Frost",
     "author": "xypotion",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Shin Megami Tensei"
+    ]
   },
   "jason_frudnick": {
     "name": "Jason Frudnick",
     "author": "Artheau",
     "version": 1,
+    "tags": [
+      "Blast Master",
+      "Male"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "jasp": {
     "name": "Jasp",
     "author": "Chonixtu",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "jogurt": {
     "name": "Jogurt",
     "author": "Nakuri",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "jolteon": {
     "name": "Jolteon",
     "author": "Drieky",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "josh-triangles": {
     "name": "JoshTriangles",
     "author": "RaylaRabbit",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality",
+      "Cat",
+      "Animal"
+    ]
   },
   "juste-belmont": {
     "name": "Juste Belmont",
     "author": "Nolouls",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Castlevania"
+    ]
   },
   "juz": {
     "name": "Juzcook",
     "author": "FedoraFriday",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Streamer",
+      "Male"
+    ]
   },
   "kaguya": {
     "name": "Kaguya",
     "author": "Linlinlin",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Female",
+      "Love is War",
+      "Kaguya-sama"
+    ]
   },
   "kain": {
     "name": "Kain",
     "author": "Chew Terr",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Final Fantasy",
+      "Male"
+    ]
   },
   "kakyoin": {
     "name": "Kakyoin",
     "author": "blanketc (pearl)",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "JoJo's Bizarre Adventure"
+    ]
   },
   "katsura": {
     "name": "Katsura",
     "author": "atth3h3art0fwinter",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Gintama",
+      "Cartoon",
+      "Male"
+    ]
   },
   "kecleon": {
     "name": "Kecleon",
     "author": "Gylergin",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "kefka": {
     "name": "Kefka",
     "author": "Chew Terr",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Final Fantasy",
+      "Male",
+      "Villain"
+    ]
   },
   "kenny_mccormick": {
     "name": "Kenny McCormick",
     "author": "Artheau",
     "version": 1,
+    "tags": [
+      "South Park",
+      "Male"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "ketchup": {
     "name": "Ketchup",
     "author": "t0uchan",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Tasty",
+      "IRL"
+    ]
   },
   "kholdstare": {
     "name": "Kholdstare",
     "author": "kan",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "ALTTP NPC",
+      "Legend of Zelda",
+      "Boss"
+    ]
   },
   "king_gothalion": {
     "name": "King Gothalion",
     "author": "kickpixel",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Streamer",
+      "Personality",
+      "Male"
+    ]
   },
   "king_graham": {
     "name": "King Graham",
     "author": "MisterKerr",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "King's Quest",
+      "Male"
+    ]
   },
   "kinu": {
     "name": "Kinu",
     "author": "UberNooga",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Temtem"
+    ]
   },
   "kira": {
     "name": "Kira",
     "author": "Maya Neko Comics",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Comics",
+      "Female"
+    ]
   },
   "kirby-d3": {
     "name": "Kirby (Dreamland 3)",
     "author": "Plouni",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Kirby"
+    ]
   },
   "kirby-meta": {
     "name": "Kirby",
     "author": "KHRoxas",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male",
+      "Kirby"
+    ]
   },
   "kite": {
     "name": "Kite",
     "author": "scoutjd",
-    "version": 2
+    "version": 2,
+    "tags": [
+      ".hack"
+    ]
   },
   "koda": {
     "name": "Koda",
     "author": "Koda",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "koopa": {
     "name": "Koopa",
     "author": "Tryford",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Super Mario Bros",
+      "Mario",
+      "Enemy"
+    ]
   },
   "koragi": {
     "name": "Koragi",
     "author": "Antroyst",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Female",
+      "Personality"
+    ]
   },
   "kore8": {
     "name": "Kore8",
     "author": "Skewer",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "korok": {
     "name": "Korok",
     "author": "atth3h3art0fwinter",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "The Legend of Zelda",
+      "Wind Waker",
+      "NPC"
+    ]
   },
   "kris": {
     "name": "Kris",
     "author": "nani6400",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Deltarune"
+    ]
   },
   "krissy": {
     "name": "Krissy",
     "author": "_aitchFactor",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "kriv": {
     "name": "Kriv",
     "author": "UltChimi",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "kromb": {
     "name": "Kromb",
     "author": "Nekoni_Hoozuki",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "lakitu": {
     "name": "Lakitu",
     "author": "SirCzah",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Mario"
+    ]
   },
   "lanux": {
     "name": "Lanux",
     "author": "Nekoni_Hoozuki",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "lapras": {
     "name": "Lapras",
     "author": "Fish_waffle64",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "latias": {
     "name": "Latias",
     "author": "WiipartyU",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "latios": {
     "name": "Latios",
     "author": "WiipartyU",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "leafeon": {
     "name": "Leafeon",
     "author": "Drieky",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "league-mascot": {
     "name": "League Mascot",
     "author": "ptrain24",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda",
+      "League"
+    ]
   },
   "leongar": {
     "name": "Leongar",
     "author": "Lougaroc",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Kirby",
+      "Animal"
+    ]
   },
   "lest": {
     "name": "Lest",
     "author": "PrideToRuleEarth",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Final Fantasy"
+    ]
   },
   "lestat": {
     "name": "Lestat",
     "author": "Ziusudra",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male",
+      "Bahamut Lagoon"
+    ]
   },
   "lily": {
     "name": "Lily",
     "author": "ScatlinkSean",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Blossom Tales",
+      "Female"
+    ]
   },
   "linja": {
     "name": "Linja",
     "author": "Razhagal",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "link-redrawn": {
     "name": "Link Redrawn",
     "author": "Spiffy",
-    "version": 4
+    "version": 4,
+    "tags": [
+      "Link",
+      "ALTTP",
+      "Male"
+    ]
   },
   "link-z1": {
     "name": "Link (Zelda 1)",
     "author": "Starry Melody",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "linkhatcolor": {
     "name": "Hat Color Link",
     "author": "Damon",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "linktuniccolor": {
     "name": "Tunic Color Link",
     "author": "Damon",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "little-hylian": {
     "name": "Little Hylian",
     "author": "MM102",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male",
+      "Personality",
+      "Pokemon"
+    ]
   },
   "littlepony": {
     "name": "Pony",
     "author": "Botchos",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "My Little Pony",
+      "Female",
+      "Animal"
+    ]
   },
   "locke": {
     "name": "Locke",
     "author": "Rose",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male",
+      "Final Fantasy"
+    ]
   },
   "locke_merchant": {
     "name": "Figaro Merchant",
     "author": "Artheau",
     "version": 1,
+    "tags": [
+      "Final Fantasy",
+      "Male"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "lord-hoell": {
     "name": "Lord Hoell",
     "author": "Ochahime",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality",
+      "Male"
+    ]
   },
   "lucario": {
     "name": "Lucario",
     "author": "Achy",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "lucas": {
     "name": "Lucas",
     "author": "Plouni",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Mother",
+      "Male",
+      "Protagonist"
+    ]
   },
   "luckwurst-joe": {
     "name": "LuckwurstJoe",
     "author": "LuckwurstJoe/Nekoni_Hoozuki",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "luffy": {
     "name": "Luffy",
     "author": "BOtheMighty",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Personality",
+      "Streamer",
+      "Male"
+    ]
   },
   "lugia": {
     "name": "Lugia",
     "author": "Charmander106",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "luigi": {
     "name": "Luigi",
     "author": "Achy",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male",
+      "Mario",
+      "Superhero"
+    ]
   },
   "lumberjack": {
     "name": "Lumberjack",
     "author": "norskmatty",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "ALTTP",
+      "NPC"
+    ]
   },
   "luna-maindo": {
     "name": "Luna Maindo",
     "author": "IkkyLights",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Female",
+      "Elsword"
+    ]
   },
   "lycanroc": {
     "name": "Lycanroc",
     "author": "Lougaroc",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "lynea": {
     "name": "Lynea",
     "author": "Artimus83/Nekoni_Hoozuki",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "lynel-botw": {
     "name": "Lynel (BotW)",
     "author": "Lougaroc",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Legend of Zelda",
+      "Villain"
+    ]
   },
   "mad_tears": {
     "name": "Mad_Tears",
     "author": "littlefatpanda",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "madeline": {
     "name": "Madeline",
     "author": "Jam",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Female",
+      "Celeste"
+    ]
   },
   "magus": {
     "name": "Magus",
     "author": "PlaguedOne",
     "version": 1,
+    "tags": [
+      "Chrono Trigger",
+      "Villain",
+      "Male"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "maiden": {
     "name": "Maiden",
     "author": "Plan",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "ALTTP NPC",
+      "Female",
+      "Legend of Zelda"
+    ]
   },
   "majora": {
     "name": "Majora's Mask",
     "author": "Dawn",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Legend of Zelda",
+      "Majora's Mask",
+      "Villain"
+    ]
   },
   "mallow-cat": {
     "name": "Mallow (Cat)",
     "author": "FedoraFriday",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Cat",
+      "Animal",
+      "Streamer"
+    ]
   },
   "mangalink": {
     "name": "Manga Link",
     "author": "kan",
-    "version": 3
+    "version": 3,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "maplequeen": {
     "name": "Maple Queen",
     "author": "Zarby89",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Female"
+    ]
   },
   "marin": {
     "name": "Marin",
     "author": "Nocturnesthesia",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Legend of Zelda",
+      "Female"
+    ]
   },
   "mario-classic": {
     "name": "Mario (Classic)",
     "author": "Damon",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Mario",
+      "Male"
+    ]
   },
   "mario_tanooki": {
     "name": "Tanooki Mario",
     "author": "Nocturnesthesia",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Mario",
+      "Male"
+    ]
   },
   "mariocappy": {
     "name": "Mario and Cappy",
     "author": "Damon",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Mario",
+      "Male"
+    ]
   },
   "marisa": {
     "name": "Marisa Kirisame",
     "author": "Achy",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Touhou Project",
+      "Female"
+    ]
   },
   "matthias": {
     "name": "Matthias",
     "author": "Marcus Bolduc",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Redwall",
+      "Male",
+      "Cartoon",
+      "Book"
+    ]
   },
   "meatwad": {
     "name": "Meatwad",
     "author": "kan",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Male",
+      "Aqua Teen Hunger Force",
+      "Cartoon Network"
+    ]
   },
   "medallions": {
     "name": "Medallions",
     "author": "Minnie Trethewey",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "ALTTP NPC",
+      "Legend of Zelda"
+    ]
   },
   "medli": {
     "name": "Medli",
     "author": "Kzinssie",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Legend of Zelda",
+      "Female",
+      "Bird"
+    ]
   },
   "megaman": {
     "name": "Mega Man (Classic)",
     "author": "CrebleStar",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male",
+      "Megaman"
+    ]
   },
   "megaman-x": {
     "name": "Megaman X",
     "author": "PlaguedOne",
     "version": 2,
+    "tags": [
+      "Male",
+      "Megaman"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "megaman-x2": {
     "name": "Megaman X2",
     "author": "PlaguedOne",
     "version": 1,
+    "tags": [
+      "Male",
+      "Megaman"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "metaknight": {
     "name": "Meta Knight",
     "author": "Plouni",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Kirby",
+      "Male"
+    ]
   },
   "meteion": {
     "name": "Meteion",
     "author": "MintToBe",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Final Fantasy"
+    ]
   },
   "metroid": {
     "name": "Baby Metroid",
     "author": "Jam",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Metroid",
+      "Alien"
+    ]
   },
   "mew": {
     "name": "MewLp",
     "author": "MewLp",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "mike-jones": {
     "name": "Mike Jones",
     "author": "Fish_waffle64",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "StarTropics",
+      "Male"
+    ]
   },
   "milly": {
     "name": "Milly",
     "author": "Acmlm",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "mimic": {
     "name": "Mimic",
     "author": "Chew Terr",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Villain",
+      "Dragon Quest"
+    ]
   },
   "mimikyu": {
     "name": "Mimikyu",
     "author": "Plouni",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "minish_link": {
     "name": "Minish Link",
     "author": "Artheau",
     "version": 1,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "minishcaplink": {
     "name": "Minish Cap Link",
     "author": "InTheBeef",
-    "version": 3
+    "version": 3,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "mipha": {
     "name": "Mipha",
     "author": "RippedSnorlax",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Legend of Zelda",
+      "Breath of the Wild",
+      "Female"
+    ]
   },
   "missingno": {
     "name": "missingno",
     "author": "AAhbxsujd",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "moblin": {
     "name": "Moblin",
     "author": "Noctai_",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Legend of Zelda",
+      "ALTTP"
+    ]
   },
   "modernlink": {
     "name": "Modern Link",
     "author": "RyuTech",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "moechicken": {
     "name": "MoeChicken",
     "author": "MoeChicken",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality",
+      "Animal"
+    ]
   },
   "momiji": {
     "name": "Momiji Inubashiri",
     "author": "Ardaceus",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Touhou Project",
+      "Female"
+    ]
   },
   "moosh": {
     "name": "Moosh",
     "author": "PlaguedOne",
     "version": 1,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda",
+      "Animal"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "mouse": {
     "name": "Mouse",
     "author": "Malthaez",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Animal"
+    ]
   },
   "ms-paintdog": {
     "name": "Ms. Paint Dog",
     "author": "TehRealSalt",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Animal"
+    ]
   },
   "mushy": {
     "name": "Power Up with Pride Mushroom",
     "author": "Achy",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Pride"
+    ]
   },
   "navi": {
     "name": "Navi",
     "author": "qwertymodo",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Female",
+      "Legend of Zelda"
+    ]
   },
   "navirou": {
     "name": "Navirou",
     "author": "Lori",
-    "version": 3
+    "version": 3,
+    "tags": [
+      "Monster Hunter"
+    ]
   },
   "nayada": {
     "name": "Nayada",
     "author": "Plouni",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "necrosky90": {
     "name": "Necrosky90",
     "author": "Necrosky90",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "ned-flanders": {
     "name": "Ned Flanders",
     "author": "JJ0033LL",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male",
+      "Cartoon",
+      "Simpsons"
+    ]
   },
   "nekoni_hoozuki": {
     "name": "Nekoni Hoozuki",
     "author": "Nekoni_Hoozuki",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "neosad": {
     "name": "Neosad",
     "author": "Dr. Deadrewski",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Personality",
+      "Streamer"
+    ]
   },
   "nepgear": {
     "name": "Nepgear",
     "author": "HoxNorf",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Hyperdemension Neptunia"
+    ]
   },
   "neptune": {
     "name": "Neptune",
     "author": "HoxNorf",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Hyperdemension Neptunia"
+    ]
   },
   "neslink": {
     "name": "NES Link",
     "author": "Minnie Trethewey/kan",
-    "version": 3
+    "version": 3,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "ness": {
     "name": "Ness",
     "author": "Lantis",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Male",
+      "Earthbound"
+    ]
   },
   "nia": {
     "name": "Nia",
     "author": "Mojonbo",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Xenoblade",
+      "Female"
+    ]
   },
   "niddraig": {
     "name": "Niddraig",
     "author": "Jakebob",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Final Fantasy",
+      "Personality"
+    ]
   },
   "niko": {
     "name": "Niko",
     "author": "ScatlinkSean",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "OneShot",
+      "Cat"
+    ]
   },
   "ninten": {
     "name": "Ninten",
     "author": "Plouni",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Mother",
+      "Male",
+      "Earthbound"
+    ]
   },
   "octorok": {
     "name": "Octorok",
     "author": "Fire-Luigi",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Enemy",
+      "Legend of Zelda"
+    ]
   },
   "olde-man": {
     "name": "Olde Man",
     "author": "Justin",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male",
+      "NPC",
+      "Legend of Zelda"
+    ]
   },
   "oldman": {
     "name": "Old Man",
     "author": "Zarby89",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "ALTTP NPC",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "ori": {
     "name": "Ori",
     "author": "Phant",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Ori",
+      "Male"
+    ]
   },
   "outlinelink": {
     "name": "Outline Link",
     "author": "VT",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "paper-mario": {
     "name": "Paper Mario",
     "author": "Fire-Luigi",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Mario",
+      "Male",
+      "Super Mario"
+    ]
   },
   "parallelworldslink": {
     "name": "Parallel Worlds Link",
     "author": "SePH/InTheBeef",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "patia": {
     "name": "Patia",
     "author": "AaronDobbe",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Dragalia Lost"
+    ]
   },
   "paul-s-woodman": {
     "name": "Paul the Woodsman",
     "author": "Tryford",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link"
+    ]
   },
   "paula": {
     "name": "Paula",
     "author": "Fish_waffle64",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Earthbound",
+      "Female"
+    ]
   },
   "peach": {
     "name": "Princess Peach",
     "author": "RoPan",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Mario",
+      "Princess",
+      "Female"
+    ]
   },
   "penguinlink": {
     "name": "Penguin Link",
     "author": "Fish_waffle64",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Link",
+      "Animal"
+    ]
   },
   "pete": {
     "name": "Pete",
     "author": "Lantis",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Male",
+      "Harvest Moon"
+    ]
   },
   "phoenix-wright": {
     "name": "Phoenix Wright",
     "author": "SnipSlum",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male",
+      "Ace Attorney"
+    ]
   },
   "pikachu": {
     "name": "Pikachu",
     "author": "t0uchan",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "pinkribbonlink": {
     "name": "Pink Ribbon Link",
     "author": "kan",
-    "version": 3
+    "version": 3,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "piranha_plant": {
     "name": "Piranha Plant",
     "author": "lecremateur",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Mario",
+      "Villain"
+    ]
   },
   "plagueknight": {
     "name": "Plague Knight",
     "author": "Gwenegade",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Shovel Knight",
+      "Male"
+    ]
   },
   "plouni": {
     "name": "Plouni",
     "author": "Plouni",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "poc-link": {
     "name": "PoC Link",
     "author": "Nolouls",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link"
+    ]
   },
   "pokey": {
     "name": "Pokey",
     "author": "kan",
-    "version": 3
+    "version": 3,
+    "tags": [
+      "ALTTP NPC",
+      "Legend of Zelda"
+    ]
   },
   "popoi": {
     "name": "Popoi",
     "author": "ItsSupercar",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Secret of Mana",
+      "Male"
+    ]
   },
   "poppy": {
     "name": "Poppy",
     "author": "cbass601",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Trolls",
+      "Female"
+    ]
   },
   "porg_knight": {
     "name": "Porg Knight",
     "author": "PorgCollector",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Star Wars"
+    ]
   },
   "power-pigg": {
     "name": "Power Pigg",
     "author": "looking4giants",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Animal",
+      "Power Piggs of the Dark Age"
+    ]
   },
   "power-ranger": {
     "name": "Power Ranger",
     "author": "Zeta Xero",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Power Ranger"
+    ]
   },
   "powerpuff_girl": {
     "name": "Powerpuff Girl",
     "author": "Gwenegade",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Female",
+      "Superhero",
+      "Powerpuff Girls",
+      "Cartoon Network"
+    ]
   },
   "pridelink": {
     "name": "Pride Link",
     "author": "proximitysound",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda",
+      "Pride"
+    ]
   },
   "primm": {
     "name": "Primm",
     "author": "Artheau",
     "version": 1,
+    "tags": [
+      "Secret of Mana",
+      "Female"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "princess_bubblegum": {
     "name": "Princess Bubblegum",
     "author": "Devan2002",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Female",
+      "Cartoon Network"
+    ]
   },
   "prof-renderer-grizzleton": {
     "name": "Prof. Renderer Grizzleton",
     "author": "Professor Renderer",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Personality"
+    ]
   },
   "professor": {
     "name": "The Professor",
     "author": "PlaguedOne",
     "version": 1,
+    "tags": [
+      "Personality",
+      "Rush",
+      "Male"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "protogen": {
     "name": "Protogen",
     "author": "Purple Peak",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Furry"
+    ]
   },
   "psyduck": {
     "name": "Psyduck",
     "author": "skovacs1",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "pug": {
     "name": "The Pug",
     "author": "Achy",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality",
+      "Animal",
+      "Streamer",
+      "Male"
+    ]
   },
   "purplechest-bottle": {
     "name": "Purple Chest",
     "author": "Minnie Trethewey",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "ALTTP NPC",
+      "Legend of Zelda"
+    ]
   },
   "pyro": {
     "name": "Pyro",
     "author": "malmo",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Team Fortress",
+      "Male"
+    ]
   },
   "quadbanger": {
     "name": "QuadBanger",
     "author": "Kai Gomez",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality",
+      "Male"
+    ]
   },
   "rainbowlink": {
     "name": "Rainbow Link",
     "author": "kan",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "randi": {
     "name": "Randi",
     "author": "RoodyOh",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Secret of Mana"
+    ]
   },
   "rat": {
     "name": "Rat",
     "author": "atth3h3art0fwinter",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "ALTTP NPC",
+      "Legend of Zelda"
+    ]
   },
   "red": {
     "name": "Red",
     "author": "WiipartyU",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "red-mage": {
     "name": "Red Mage",
     "author": "TheRedMage",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Final Fantasy"
+    ]
   },
   "reimu-hoxnorf": {
     "name": "Reimu Hakurei (HoxNorf)",
     "author": "HoxNorf",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Touhou Project",
+      "Female"
+    ]
   },
   "reimu-rickyofkokiri": {
     "name": "Reimu Hakurei (RickyofKokiri)",
     "author": "RickyofKokiri",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Touhou Project",
+      "Female"
+    ]
   },
   "remeer": {
     "name": "Remeer",
     "author": "Herowho",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Brain Lord",
+      "Male"
+    ]
   },
   "remus-ruldufus-black": {
     "name": "Remus R Black",
     "author": "The3rdX",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "renoko": {
     "name": "Renoko",
     "author": "CreatureUnknown",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Animal",
+      "Personality"
+    ]
   },
   "reverse-mails": {
     "name": "Reverse Mail Order",
     "author": "Wild Fang",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "rick": {
     "name": "Rick",
     "author": "Eric the Terrible/Devan 2002",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Male",
+      "Cartoon Network"
+    ]
   },
   "robotlink": {
     "name": "Robo-Link 9000",
     "author": "kan",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "rocko": {
     "name": "Rocko",
     "author": "t0uchan",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Male",
+      "Nickelodeon"
+    ]
   },
   "rocky": {
     "name": "Rocky",
     "author": "Charmander106",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Pocky and Rocky",
+      "Animal"
+    ]
   },
   "roronoa-zoro": {
     "name": "Roronoa Zoro",
     "author": "Drieky",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "One Piece",
+      "Anime"
+    ]
   },
   "rottytops": {
     "name": "Rottytops",
     "author": "PlaguedOne",
     "version": 2,
+    "tags": [
+      "Cartoon"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "rover": {
     "name": "Rover",
     "author": "NO Body the Dragon",
     "version": 1,
+    "tags": [
+      "Male",
+      "Animal Crossing",
+      "Cat"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "roykoopa": {
     "name": "Roy Koopa",
     "author": "Achy",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male",
+      "Mario"
+    ]
   },
   "rozalyndis": {
     "name": "Rozalyndis",
     "author": "Unfathomarble",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "rumia": {
     "name": "Rumia",
     "author": "Achy",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Touhou Project",
+      "Female"
+    ]
   },
   "rydia": {
     "name": "Rydia",
     "author": "Sho",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Final Fantasy",
+      "Female"
+    ]
   },
   "ryu": {
     "name": "Ryu",
     "author": "PlaguedOne",
     "version": 2,
+    "tags": [
+      "Male",
+      "Street Fighter"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "sailor-jupiter": {
     "name": "Sailor Jupiter",
     "author": "Sharpefern",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Sailor Moon",
+      "Female"
+    ]
   },
   "sailor-mars": {
     "name": "Sailor Mars",
     "author": "Sharpefern",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Sailor Moon",
+      "Female"
+    ]
   },
   "sailor-mercury": {
     "name": "Sailor Mercury",
     "author": "Sharpefern",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Sailor Moon",
+      "Female"
+    ]
   },
   "sailor-saturn": {
     "name": "Sailor Saturn",
     "author": "Gwenegade",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Sailor Moon",
+      "Female",
+      "Cartoon"
+    ]
   },
   "sailor-venus": {
     "name": "Sailor Venus",
     "author": "Sharpefern",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Sailor Moon",
+      "Female"
+    ]
   },
   "sailormoon": {
     "name": "Sailor Moon",
     "author": "Gwenegade",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Sailor Moon",
+      "Female",
+      "Cartoon"
+    ]
   },
   "saitama": {
     "name": "Saitama",
     "author": "Dabeanjelly/Ath3h3art0fwinter",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Male",
+      "Superhero"
+    ]
   },
   "samurott": {
     "name": "Samurott",
     "author": "Lougaroc",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "samus": {
     "name": "Samus",
     "author": "Fish_waffle64",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Metroid",
+      "Female"
+    ]
   },
   "samus-sm": {
     "name": "Samus (Super Metroid)",
     "author": "Ben G",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Metroid",
+      "Female"
+    ]
   },
   "samus_classic": {
     "name": "Samus (Classic)",
     "author": "Fish_waffle64",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Metroid",
+      "Female"
+    ]
   },
   "sans-carld": {
     "name": "Sans (Carld923)",
     "author": "Carld923",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Undertale",
+      "Male",
+      "Sans"
+    ]
   },
   "sans-tux": {
     "name": "Sans (Tux_66)",
     "author": "tux_66",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Undertale",
+      "Male",
+      "Sans"
+    ]
   },
   "santahat-link": {
     "name": "Santa Hat Link",
     "author": "Lexitik",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Male"
+    ]
   },
   "santalink": {
     "name": "Santa Link",
     "author": "HOHOHO",
-    "version": 3
+    "version": 3,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda",
+      "Festive"
+    ]
   },
   "saria": {
     "name": "Saria",
     "author": "JaidynReiman",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "The Legend of Zelda",
+      "Female",
+      "NPC"
+    ]
   },
   "scholar": {
     "name": "Scholar",
     "author": "Damon",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Male"
+    ]
   },
   "selan": {
     "name": "Selan",
     "author": "atth3h3art0fwinter",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Lufia",
+      "Female"
+    ]
   },
   "sevens1ns": {
     "name": "SevenS1ns",
     "author": "Hroun",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality",
+      "Streamer",
+      "Male"
+    ]
   },
   "shade": {
     "name": "Shade",
     "author": "NO Body the Dragon",
     "version": 1,
+    "tags": [
+      "Personality"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "shadow": {
     "name": "Shadow",
     "author": "CGG Zayik",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Final Fantasy",
+      "Male"
+    ]
   },
   "shantae": {
     "name": "Shantae",
     "author": "skovacs1",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Shantae",
+      "Female"
+    ]
   },
   "shiluna": {
     "name": "Shiluna",
     "author": "Nekoni_Hoozuki",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "shin": {
     "name": "Shin",
     "author": "Nekoni_Hoozuki",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "shinmyoumaru-sukuna": {
     "name": "Shinmyoumaru Sukuna",
     "author": "Pasta La Vista",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Touhou",
+      "Female"
+    ]
   },
   "shopkeeper-link": {
     "name": "Shopkeeper Link",
     "author": "mm2nescartridge",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link"
+    ]
   },
   "shoujo": {
     "name": "Shoujo",
     "author": "JephWahl",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "shuppet": {
     "name": "Shuppet",
     "author": "kan",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Pokemon",
+      "Ghost"
+    ]
   },
   "shy-gal": {
     "name": "Shy Gal",
     "author": "FedoraFriday",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Mario",
+      "Female"
+    ]
   },
   "shy-guy": {
     "name": "Shy Guy",
     "author": "skovacs1",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Mario"
+    ]
   },
   "sighn_waive": {
     "name": "SighnWaive",
     "author": "GenoCL",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "skunk": {
     "name": "Skunk",
     "author": "Hiveul",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "slime": {
     "name": "Slime",
     "author": "KamenRideDecade",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Dragon Quest"
+    ]
   },
   "slowpoke": {
     "name": "Slowpoke",
     "author": "Joey_Rat",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "snes-controller": {
     "name": "SNES Controller",
     "author": "cbass601",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "SNES"
+    ]
   },
   "sobble": {
     "name": "Sobble",
     "author": "Drieky",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "sodacan": {
     "name": "Soda Can",
     "author": "Zarby89",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Sprite",
+      "Tasty",
+      "IRL"
+    ]
   },
   "sokka": {
     "name": "Sokka",
     "author": "Sharpefern",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male",
+      "Avatar the Last Airbender"
+    ]
   },
   "solaire": {
     "name": "Solaire of Astora",
     "author": "Knilip",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Dark Souls",
+      "Male"
+    ]
   },
   "soldiersprite": {
     "name": "Hyrule Soldier",
     "author": "InTheBeef",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Legend of Zelda",
+      "ALTTP NPC"
+    ]
   },
   "sonic": {
     "name": "Sonic the Hedgehog",
     "author": "Osaka",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male",
+      "Sonic the Hedgehog"
+    ]
   },
   "sora": {
     "name": "Sora",
     "author": "roxas232",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male",
+      "Kingdom Hearts"
+    ]
   },
   "sora_kh1": {
     "name": "Sora (KH1)",
     "author": "ScatlinkSean",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male",
+      "Kingdom Hearts"
+    ]
   },
   "spamton-g-spamton": {
     "name": "Spamton G. Spamton",
     "author": "Pasta La Vista",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Deltarune"
+    ]
   },
   "spat": {
     "name": "Spat",
     "author": "NO Body the Dragon",
     "version": 1,
+    "tags": [
+      "Hamtaro",
+      "Villain"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "spikedroller": {
     "name": "Spiked Roller",
     "author": "PlaguedOne",
     "version": 1,
+    "tags": [
+      "ALTTP",
+      "NPC"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "spiritendo": {
     "name": "Spiritendo",
     "author": "Nekoni_Hoozuki",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Animal",
+      "Personality"
+    ]
   },
   "spongebob": {
     "name": "Spongebob Squarepants",
     "author": "JJ0033LL",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male",
+      "Spongebob Squarepants"
+    ]
   },
   "spyro": {
     "name": "Spyro the Dragon",
     "author": "Drieky",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Spyro the Dragon"
+    ]
   },
   "squall": {
     "name": "Squall",
     "author": "Maessan",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male",
+      "Final Fantasy"
+    ]
   },
   "squiddy": {
     "name": "Salty Squiddy",
     "author": "Siletrea",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "squirrel": {
     "name": "Squirrel",
     "author": "Fish_waffle64",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Animal",
+      "Personality",
+      "Streamer"
+    ]
   },
   "squirtle": {
     "name": "Squirtle",
     "author": "Numberplay",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "stalfos": {
     "name": "Stalfos",
     "author": "Artheau",
     "version": 1,
+    "tags": [
+      "ALTTP NPC",
+      "Legend of Zelda"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "stan": {
     "name": "Stan",
     "author": "kan",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Male",
+      "Okage: Shadow King"
+    ]
   },
   "staticlink": {
     "name": "Static Link",
     "author": "kan",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda",
+      "Randomizer"
+    ]
   },
   "steamedhams": {
     "name": "Steamed Hams",
     "author": "AFewGoodTaters",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Cartoon"
+    ]
   },
   "stick_man": {
     "name": "Stick Man",
     "author": "skovacs1",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "stitch": {
     "name": "Stitch",
     "author": "NO_Body_The_Dragon",
     "version": 1,
+    "tags": [
+      "Disney",
+      "Male",
+      "Lilo and Stitch"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "superbomb": {
     "name": "Super Bomb",
     "author": "Ninjakauz",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "ALTTP NPC",
+      "Legend of Zelda"
+    ]
   },
   "superbunny": {
     "name": "Super Bunny",
     "author": "TheOkayGuy",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "supermeatboy": {
     "name": "Super Meat Boy",
     "author": "Achy",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male",
+      "Meat Boy"
+    ]
   },
   "susie": {
     "name": "Susie",
     "author": "Zandra",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Female",
+      "Undertale",
+      "Deltarune"
+    ]
   },
   "swatchy": {
     "name": "Swatchy",
     "author": "Minnie Trethewey",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "swiper": {
     "name": "Swiper",
     "author": "Purple Peak",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Male",
+      "Villain",
+      "Dora the Explorer"
+    ]
   },
   "swirldrop": {
     "name": "SwirlDrop",
     "author": "happytoaster",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "tasbot": {
     "name": "TASBot",
     "author": "GenoCL",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "teatime": {
     "name": "Tea Time",
     "author": "SirCzah",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality",
+      "Streamer"
+    ]
   },
   "teddiursa": {
     "name": "Teddiursa",
     "author": "Charmander106",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "terra": {
     "name": "Terra (Esper)",
     "author": "All-in-one Mighty",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Final Fantasy",
+      "Female"
+    ]
   },
   "terry": {
     "name": "Terry (Contact DS)",
     "author": "CD-Mestay",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male",
+      "Contact DS"
+    ]
   },
   "tetra": {
     "name": "Tetra",
     "author": "Ferelheart",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Legend of Zelda",
+      "Female"
+    ]
   },
   "tgh": {
     "name": "TGH",
     "author": "Drew Wise, pizza_for_free",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality",
+      "Streamer",
+      "Male"
+    ]
   },
   "the-robot": {
     "name": "The Robot",
     "author": "The Corgi King",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Enter the Gungeon"
+    ]
   },
   "thief": {
     "name": "Thief",
     "author": "Devan2002",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "ALTTP NPC",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "thinkdorm": {
     "name": "ThinkDorm",
     "author": "PlaguedOne",
     "version": 1,
+    "tags": [
+      "ALTTP NPC",
+      "Villain"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "thomcrow": {
     "name": "Thomcrow",
     "author": "Thom",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality",
+      "Streamer",
+      "Male",
+      "Bird"
+    ]
   },
   "tile": {
     "name": "Tile",
     "author": "kan",
-    "version": 3
+    "version": 3,
+    "tags": [
+      "ALTTP NPC",
+      "Legend of Zelda"
+    ]
   },
   "tingle": {
     "name": "Tingle",
     "author": "Xenobond",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Legend of Zelda",
+      "Male"
+    ]
   },
   "tmnt": {
     "name": "TMNT",
     "author": "SirCzah",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Animal",
+      "Male",
+      "Cartoon"
+    ]
   },
   "toad": {
     "name": "Toad",
     "author": "Zarby89",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Male",
+      "Mario"
+    ]
   },
   "toadette": {
     "name": "Toadette",
     "author": "Devan2002",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Female",
+      "Mario"
+    ]
   },
   "toadette_captain": {
     "name": "Captain Toadette",
     "author": "Devan2002",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Female",
+      "Mario"
+    ]
   },
   "totem-links": {
     "name": "TotemLinks",
     "author": "Yotohan",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "treymond": {
     "name": "Dr. Treymond Spyre Spyreson III",
     "author": "Drieky",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality",
+      "Pokemon"
+    ]
   },
   "trogdor": {
     "name": "Trogdor the Burninator",
     "author": "Minnie Trethewey/kan",
-    "version": 3
+    "version": 3,
+    "tags": [
+      "Male"
+    ]
   },
   "tueffel": {
     "name": "Tueffel",
     "author": "Tueffelchen",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "tunic": {
     "name": "Tunic",
     "author": "tosh",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Tunic",
+      "Fox",
+      "Animal"
+    ]
   },
   "twilightprincesszelda": {
     "name": "TP Zelda",
     "author": "Fish_waffle64",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Legend of Zelda",
+      "Female"
+    ]
   },
   "two_faced": {
     "name": "TwoFaced",
     "author": "Devan2002",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Personality"
+    ]
   },
   "ty": {
     "name": "Ty the Tasmanian Tiger",
     "author": "Fish_waffle64",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Animal",
+      "Ty the Tasmanian Tiger"
+    ]
   },
   "ufo-kirby": {
     "name": "UFO Kirby",
     "author": "PlaguedOne",
     "version": 1,
+    "tags": [
+      "Kirby"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "ultros": {
     "name": "Ultros",
     "author": "PlaguedOne",
     "version": 2,
+    "tags": [
+      "Final Fantasy"
+    ],
     "note": "Not to be used for activities related to monetary gain."
   },
   "umbreon": {
     "name": "Umbreon",
     "author": "Drieky",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "unicorn": {
     "name": "Unicorn",
     "author": "Myric",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Animal",
+      "Unicorn"
+    ]
   },
   "valeera": {
     "name": "Valeera",
     "author": "Glan",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Warcraft",
+      "Female"
+    ]
   },
   "vanillalink": {
     "name": "VanillaLink",
     "author": "Gwenegade",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda"
+    ]
   },
   "vaporeon": {
     "name": "Vaporeon",
     "author": "Aquana",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "vegeta": {
     "name": "Vegeta",
     "author": "Merciter",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male",
+      "Dragonball"
+    ]
   },
   "vera": {
     "name": "Vera",
     "author": "aitchFactor",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "vitreous": {
     "name": "Vitreous",
     "author": "Glan",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "ALTTP NPC",
+      "Legend of Zelda",
+      "Boss"
+    ]
   },
   "vivi": {
     "name": "Vivi",
     "author": "RyuTech",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Final Fantasy",
+      "Male"
+    ]
   },
   "vivian": {
     "name": "Vivian",
     "author": "SirCzah",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Mario",
+      "Female"
+    ]
   },
   "wackerly": {
     "name": "Wackerly",
     "author": "Wackerly",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "wario": {
     "name": "Wario",
     "author": "Deagans",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Male",
+      "Mario",
+      "Villain"
+    ]
   },
   "whitemage": {
     "name": "White Mage",
     "author": "TheRedMage",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Final Fantasy"
+    ]
   },
   "will": {
     "name": "Will",
     "author": "Xenobond",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Illusion of Gaia",
+      "Male"
+    ]
   },
   "wolf": {
     "name": "Wolf O' Donnell",
     "author": "Lougaroc",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "StarFox"
+    ]
   },
   "wolf_link": {
     "name": "Wolf Link (Festive)",
     "author": "Fish/Beef-Chan",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda",
+      "Animal",
+      "Festive"
+    ]
   },
   "wolf_link_tp": {
     "name": "Wolf Link (TP)",
     "author": "Gfish59",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Link",
+      "Male",
+      "Legend of Zelda",
+      "Animal"
+    ]
   },
   "wuzaiiii": {
     "name": "WuZaiiii",
     "author": "Nekoni_Hoozuki",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Personality"
+    ]
   },
   "yoshi": {
     "name": "Yoshi",
     "author": "Yotohan",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Mario"
+    ]
   },
   "yunica": {
     "name": "Yunica Tovah",
     "author": "Fish_waffle64",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Female",
+      "Ys"
+    ]
   },
   "zagreus": {
     "name": "Zagreus",
     "author": "Gwenegade",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Hades",
+      "Male"
+    ]
   },
   "zandra": {
     "name": "Zandra",
     "author": "ZandraVandra",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Personality",
+      "Streamer",
+      "Female"
+    ]
   },
   "zaruvyen": {
     "name": "Zaruvyen",
     "author": "Drieky",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Personality",
+      "Dragon"
+    ]
   },
   "zebraunicorn": {
     "name": "Zebra Unicorn",
     "author": "Brass Man",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Animal",
+      "Personlity",
+      "Streamer"
+    ]
   },
   "zeck": {
     "name": "Zeck",
     "author": "aitchFactor",
-    "version": 3
+    "version": 3,
+    "tags": [
+      "Personality"
+    ]
   },
   "zekrom": {
     "name": "Zekrom",
     "author": "Lougaroc",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "Pokemon"
+    ]
   },
   "zelda": {
     "name": "Zelda",
     "author": "Myriachan",
-    "version": 1
+    "version": 1,
+    "tags": [
+      "ALTTP NPC",
+      "Female",
+      "Legend of Zelda"
+    ]
   },
   "zerosuitsamus": {
     "name": "Zero Suit Samus",
     "author": "Fish_waffle64",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "Metroid",
+      "Female"
+    ]
   },
   "zora": {
     "name": "Zora",
     "author": "Zarby, InTheBeef",
-    "version": 2
+    "version": 2,
+    "tags": [
+      "ALTTP NPC",
+      "Legend of Zelda"
+    ]
   }
 }

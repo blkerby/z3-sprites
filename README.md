@@ -3,7 +3,7 @@
 Community-made player sprites for A Link to the Past, for use in [z3-map-rando](https://github.com/blkerby/z3-map-rando).
 
 - `sprites/<id>.zspr`: The sprites, in ZSPR format.
-- `sprites.json`: Each sprite's name, author, upstream version, and any usage note, by ID.
+- `sprites.json`: Each sprite's name, author, upstream version, tags, and any usage note, by ID.
 
 The sprites belong to their respective authors, credited in `sprites.json`.
 

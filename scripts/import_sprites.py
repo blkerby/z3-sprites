@@ -32,6 +32,8 @@ def main():
         if not re.fullmatch(r"[a-z0-9_-]+", sprite_id):
             raise SystemExit(f"Unsupported sprite ID: {sprite_id!r}")
         entry = {"name": sprite["name"], "author": sprite["author"], "version": sprite.get("version")}
+        # A few tags are listed both with and without an initial capital.
+        entry["tags"] = [tag[0].upper() + tag[1:] for tag in sprite.get("tags", [])]
         if "note" in sprite:
             entry["note"] = " ".join(sprite["note"])
         path = SPRITES / f"{sprite_id}.zspr"
