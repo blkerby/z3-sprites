@@ -1,0 +1,2522 @@
+{
+  "abigail": {
+    "name": "Abigail",
+    "author": "Fish_waffle64",
+    "version": 1
+  },
+  "adol": {
+    "name": "Adol",
+    "author": "Yuushia",
+    "version": 1
+  },
+  "adventure-2600": {
+    "name": "Adventure 2600",
+    "author": "Purple Peak",
+    "version": 1
+  },
+  "aggretsuko": {
+    "name": "Aggretsuko",
+    "author": "skovacs1",
+    "version": 1
+  },
+  "agrias": {
+    "name": "Agrias",
+    "author": "Tux",
+    "version": 1
+  },
+  "alcoon": {
+    "name": "Alcoon",
+    "author": "Wuffie",
+    "version": 1
+  },
+  "alex": {
+    "name": "Alex",
+    "author": "Fish_waffle64",
+    "version": 1
+  },
+  "alice": {
+    "name": "Alice",
+    "author": "Artheau",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "angel": {
+    "name": "Angel",
+    "author": "NO_Body_The_Dragon",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "angry-video-game-nerd": {
+    "name": "Angry Video Game Nerd",
+    "author": "ABOhiccups",
+    "version": 1
+  },
+  "anna-lavellan": {
+    "name": "AnnaLavellan",
+    "author": "AnnaLavellan",
+    "version": 1
+  },
+  "arcane": {
+    "name": "Arcane",
+    "author": "MM102",
+    "version": 1
+  },
+  "archen": {
+    "name": "Archen",
+    "author": "Vonyee",
+    "version": 1
+  },
+  "arctic-artemis": {
+    "name": "ArcticArtemisFox",
+    "author": "Chew Terr",
+    "version": 1
+  },
+  "arcturus-chusky": {
+    "name": "ArcturusChusky",
+    "author": "Drieky",
+    "version": 1
+  },
+  "aria": {
+    "name": "Aria",
+    "author": "Maya Neko Comics",
+    "version": 1
+  },
+  "ark": {
+    "name": "Ark (Cape)",
+    "author": "wzl",
+    "version": 1
+  },
+  "ark-dorana": {
+    "name": "Ark (No Cape)",
+    "author": "Dorana",
+    "version": 2
+  },
+  "arrghus": {
+    "name": "Arrghus",
+    "author": "kan",
+    "version": 3
+  },
+  "astor": {
+    "name": "Astor",
+    "author": "Herowho",
+    "version": 1
+  },
+  "astronaut": {
+    "name": "Astronaut",
+    "author": "Malmo",
+    "version": 2
+  },
+  "asuna": {
+    "name": "Asuna",
+    "author": "Natsuru Kiyohoshi",
+    "version": 2
+  },
+  "axolotl": {
+    "name": "Axolotl",
+    "author": "The_Nalox & Chika9516",
+    "version": 1
+  },
+  "baba": {
+    "name": "Baba",
+    "author": "malmo",
+    "version": 2
+  },
+  "baby-fro-mocha": {
+    "name": "Baby Fro",
+    "author": "MochaJones10",
+    "version": 1
+  },
+  "badeline": {
+    "name": "Badeline",
+    "author": "Jam",
+    "version": 1
+  },
+  "bananas-in-pyjamas": {
+    "name": "Bananas In Pyjamas",
+    "author": "codemann8",
+    "version": 1
+  },
+  "bandit": {
+    "name": "Bandit",
+    "author": "Fenrika",
+    "version": 1
+  },
+  "batman": {
+    "name": "Batman",
+    "author": "Ninjakauz",
+    "version": 1
+  },
+  "bavarian-link": {
+    "name": "Bavarian Link",
+    "author": "The_Nalox",
+    "version": 1
+  },
+  "beau": {
+    "name": "Beau",
+    "author": "Achy",
+    "version": 1
+  },
+  "bee": {
+    "name": "Bee",
+    "author": "TarThoron",
+    "version": 1
+  },
+  "bewp": {
+    "name": "Bewp",
+    "author": "Valechec",
+    "version": 1
+  },
+  "bigkey": {
+    "name": "Big Key",
+    "author": "kan",
+    "version": 2
+  },
+  "birb": {
+    "name": "Birb",
+    "author": "Dr. Deadrewski",
+    "version": 2
+  },
+  "birb-of-paradise": {
+    "name": "Birb of Paradise",
+    "author": "Dr. Deadrewski",
+    "version": 1
+  },
+  "birdfruit": {
+    "name": "Birdfruit",
+    "author": "karafruit",
+    "version": 1
+  },
+  "birdo": {
+    "name": "Birdo",
+    "author": "BlackTycoon",
+    "version": 1
+  },
+  "blackmage": {
+    "name": "Black Mage",
+    "author": "TheRedMage",
+    "version": 1
+  },
+  "blacksmithlink": {
+    "name": "Blacksmith Link",
+    "author": "Glan",
+    "version": 1
+  },
+  "blazer": {
+    "name": "Blazer",
+    "author": "Herowho",
+    "version": 1
+  },
+  "blossom": {
+    "name": "Blossom",
+    "author": "Artheau",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "blue": {
+    "name": "Blue",
+    "author": "WiipartyU",
+    "version": 1
+  },
+  "bob": {
+    "name": "Bob",
+    "author": "kan",
+    "version": 2
+  },
+  "bobross": {
+    "name": "Bob Ross",
+    "author": "CaptainApathy",
+    "version": 1
+  },
+  "boco": {
+    "name": "Boco the Chocobo",
+    "author": "TarThoron",
+    "version": 2
+  },
+  "bomberman": {
+    "name": "Bomberman",
+    "author": "H.E.L.P.e.R.Mod2",
+    "version": 1
+  },
+  "boo": {
+    "name": "Boo",
+    "author": "Zarby89",
+    "version": 2
+  },
+  "boo-two": {
+    "name": "Boo 2",
+    "author": "Achy",
+    "version": 1
+  },
+  "bottle_o_goo": {
+    "name": "Bottle o' Goo",
+    "author": "Fish_waffle64",
+    "version": 1
+  },
+  "botw-link": {
+    "name": "BotW Link",
+    "author": "Pasta La Vista",
+    "version": 2
+  },
+  "botw-zelda": {
+    "name": "BotW Zelda",
+    "author": "Roo",
+    "version": 2
+  },
+  "bowser": {
+    "name": "Bowser",
+    "author": "Artheau",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "bowsette": {
+    "name": "Bowsette",
+    "author": "Sarah Shinespark",
+    "version": 2
+  },
+  "bowsette_red": {
+    "name": "Bowsette (Red)",
+    "author": "Sarah Shinespark",
+    "version": 2
+  },
+  "branch": {
+    "name": "Branch",
+    "author": "cbass601",
+    "version": 1
+  },
+  "brian": {
+    "name": "Brian",
+    "author": "Herowho",
+    "version": 1
+  },
+  "broccoli": {
+    "name": "Broccoli",
+    "author": "kan",
+    "version": 2
+  },
+  "bronzor": {
+    "name": "Bronzor",
+    "author": "kan",
+    "version": 2
+  },
+  "bsboy": {
+    "name": "B.S. Boy",
+    "author": "InTheBeef",
+    "version": 1
+  },
+  "bsgirl": {
+    "name": "B.S. Girl",
+    "author": "InTheBeef",
+    "version": 1
+  },
+  "bubblen": {
+    "name": "Bubblen",
+    "author": "NO Body the Dragon",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "bubbles": {
+    "name": "Bubbles",
+    "author": "Artheau",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "bullet_bill": {
+    "name": "Bullet Bill",
+    "author": "Artheau",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "buttercup": {
+    "name": "Buttercup",
+    "author": "Artheau",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "cactuar": {
+    "name": "Cactuar",
+    "author": "RyuTech",
+    "version": 1
+  },
+  "cadence": {
+    "name": "Cadence",
+    "author": "Fish_waffle64",
+    "version": 1
+  },
+  "casual-zelda": {
+    "name": "Casual Zelda",
+    "author": "Fish_waffle64",
+    "version": 1
+  },
+  "cat": {
+    "name": "Marvin the Cat",
+    "author": "Fish_waffle64",
+    "version": 3
+  },
+  "catboo": {
+    "name": "Cat Boo",
+    "author": "JaySee87",
+    "version": 1
+  },
+  "catgirl-hidari": {
+    "name": "Catgirl (Hidari)",
+    "author": "Hidari",
+    "version": 1
+  },
+  "cdilink": {
+    "name": "CD-i Link",
+    "author": "SnipSlum",
+    "version": 1
+  },
+  "celes": {
+    "name": "Celes",
+    "author": "Deagans",
+    "version": 1
+  },
+  "centaur-enos": {
+    "name": "Centaur Enos",
+    "author": "Ziusudra",
+    "version": 1
+  },
+  "charizard": {
+    "name": "Charizard",
+    "author": "Charmander106",
+    "version": 1
+  },
+  "cheepcheep": {
+    "name": "Cheep Cheep",
+    "author": "Faw",
+    "version": 1
+  },
+  "chef-pepper": {
+    "name": "Chef Pepper",
+    "author": "MiraPoix",
+    "version": 1
+  },
+  "chibity": {
+    "name": "Chibity",
+    "author": "Ecyro",
+    "version": 1
+  },
+  "chrizzz": {
+    "name": "Chrizzz",
+    "author": "Chrizzz",
+    "version": 1
+  },
+  "cinna": {
+    "name": "Cinna",
+    "author": "norskmatty",
+    "version": 2
+  },
+  "cirno": {
+    "name": "Cirno",
+    "author": "Achy",
+    "version": 1
+  },
+  "clifford": {
+    "name": "Clifford",
+    "author": "PlaguedOne",
+    "version": 2,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "clippy": {
+    "name": "Clippy",
+    "author": "PlaguedOne",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "cloud": {
+    "name": "Cloud",
+    "author": "FedoraFriday",
+    "version": 1
+  },
+  "clyde": {
+    "name": "Clyde",
+    "author": "Artheau",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "conker": {
+    "name": "Conker",
+    "author": "Charmander106/SePH",
+    "version": 1
+  },
+  "conker-neo": {
+    "name": "Conker Neo",
+    "author": "Erock Kerberos Chew",
+    "version": 1
+  },
+  "cool-90s-bun": {
+    "name": "Cool 90s Bun",
+    "author": "Gwenegade",
+    "version": 1
+  },
+  "cool-90s-link": {
+    "name": "Cool 90s Link",
+    "author": "Gwenegade",
+    "version": 1
+  },
+  "cornelius": {
+    "name": "Cornelius",
+    "author": "Lori",
+    "version": 1
+  },
+  "corona": {
+    "name": "Corona",
+    "author": "Herowho",
+    "version": 2
+  },
+  "cousin-knol": {
+    "name": "Cousin Knol",
+    "author": "Tryford",
+    "version": 1
+  },
+  "crewmate": {
+    "name": "Crewmate",
+    "author": "Fish_waffle64",
+    "version": 2
+  },
+  "crono": {
+    "name": "Crono",
+    "author": "Dr. Deadrewski",
+    "version": 2
+  },
+  "cucco": {
+    "name": "Cucco",
+    "author": "Minnie Trethewey",
+    "version": 3
+  },
+  "cursor": {
+    "name": "Cursor",
+    "author": "PlaguedOne",
+    "version": 2,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "d_owls": {
+    "name": "D.Owls",
+    "author": "D.Owls",
+    "version": 2
+  },
+  "dark-link-z2": {
+    "name": "Dark Link (Zelda 2)",
+    "author": "Wild Fang",
+    "version": 1
+  },
+  "dark-matter": {
+    "name": "Dark Matter",
+    "author": "Lougaroc",
+    "version": 2
+  },
+  "dark-panda": {
+    "name": "Dark Panda",
+    "author": "MM102",
+    "version": 1
+  },
+  "darklink-tunic": {
+    "name": "Dark Link (Tunic)",
+    "author": "Damon",
+    "version": 1
+  },
+  "darkswatchy": {
+    "name": "Dark Swatchy",
+    "author": "Minnie Trethewey",
+    "version": 2
+  },
+  "deadpool": {
+    "name": "Deadpool (SirCzah)",
+    "author": "SirCzah",
+    "version": 1
+  },
+  "deadpool-mythic": {
+    "name": "Deadpool (Mythic)",
+    "author": "Mythic",
+    "version": 1
+  },
+  "deadrock": {
+    "name": "Deadrock",
+    "author": "Glan",
+    "version": 1
+  },
+  "decidueye": {
+    "name": "Decidueye",
+    "author": "Achy",
+    "version": 1
+  },
+  "dekar": {
+    "name": "Dekar",
+    "author": "The3X",
+    "version": 1
+  },
+  "dennsen86": {
+    "name": "Dennsen86",
+    "author": "Bonzaibier",
+    "version": 1
+  },
+  "diddy-kong": {
+    "name": "Diddy Kong",
+    "author": "copybookpizza10",
+    "version": 1
+  },
+  "digdug": {
+    "name": "Dig Dug",
+    "author": "kan",
+    "version": 1
+  },
+  "dipper": {
+    "name": "Dipper",
+    "author": "Sharpefern",
+    "version": 1
+  },
+  "discord-mlp": {
+    "name": "Discord",
+    "author": "JerryEris",
+    "version": 1
+  },
+  "dot_lvl": {
+    "name": "Dot_lvl",
+    "author": "happytoaster",
+    "version": 1
+  },
+  "dragonair": {
+    "name": "Dragonair",
+    "author": "Drieky",
+    "version": 2
+  },
+  "dragonite": {
+    "name": "Dragonite",
+    "author": "Fish_waffle64",
+    "version": 2
+  },
+  "drak": {
+    "name": "Drak",
+    "author": "chpringles",
+    "version": 1
+  },
+  "drake": {
+    "name": "Drake The Dragon",
+    "author": "NO Body The Dragon",
+    "version": 2,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "drawcia": {
+    "name": "Drawcia",
+    "author": "Plouni",
+    "version": 1
+  },
+  "eevee": {
+    "name": "Eevee",
+    "author": "Drieky",
+    "version": 2
+  },
+  "eggplant": {
+    "name": "Eggplant",
+    "author": "PlaguedOne",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "eirika": {
+    "name": "Eirika",
+    "author": "Lougaroc",
+    "version": 1
+  },
+  "elfilin": {
+    "name": "Elfilin",
+    "author": "Plouni",
+    "version": 1
+  },
+  "ema-skye": {
+    "name": "Ema Skye",
+    "author": "Linlinlin",
+    "version": 1
+  },
+  "espeon": {
+    "name": "Espeon",
+    "author": "Drieky",
+    "version": 2
+  },
+  "ezlo": {
+    "name": "Ezlo",
+    "author": "cbass601",
+    "version": 1
+  },
+  "fi": {
+    "name": "Fi",
+    "author": "Lougaroc",
+    "version": 1
+  },
+  "fierce-deity-link": {
+    "name": "Fierce Deity Link",
+    "author": "Jeffreygriggs2",
+    "version": 3
+  },
+  "finn": {
+    "name": "Finn Merten",
+    "author": "Devan2002",
+    "version": 3
+  },
+  "finny_bear": {
+    "name": "Finny Bear",
+    "author": "skovacs1",
+    "version": 1
+  },
+  "fish_floodgate": {
+    "name": "Floodgate Fish",
+    "author": "Delphi1024",
+    "version": 1
+  },
+  "flareon": {
+    "name": "Flareon",
+    "author": "Drieky",
+    "version": 1
+  },
+  "flavor_guy": {
+    "name": "Flavor Guy",
+    "author": "PlaguedOne",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "fourswordslink": {
+    "name": "Four Swords Link",
+    "author": "Minnie Trethewey",
+    "version": 3
+  },
+  "foxlink": {
+    "name": "Fox Link",
+    "author": "InTheBeef",
+    "version": 1
+  },
+  "fransen": {
+    "name": "Fransen",
+    "author": "Distelschweif",
+    "version": 1
+  },
+  "freya": {
+    "name": "Freya Crescent",
+    "author": "Demoncraze",
+    "version": 1
+  },
+  "frisk": {
+    "name": "Frisk",
+    "author": "TobyFox/MisterKerr",
+    "version": 2
+  },
+  "froglink": {
+    "name": "Frog Link",
+    "author": "Minnie Trethewey",
+    "version": 4
+  },
+  "fujin": {
+    "name": "Fujin",
+    "author": "FujinAkari",
+    "version": 2
+  },
+  "future_trunks": {
+    "name": "Future Trunks",
+    "author": "Merciter",
+    "version": 1
+  },
+  "gamer": {
+    "name": "Gamer",
+    "author": "InTheBeef",
+    "version": 2
+  },
+  "gametal": {
+    "name": "GaMetal",
+    "author": "TheRedMage and Mirby",
+    "version": 1
+  },
+  "ganon": {
+    "name": "Mini Ganon",
+    "author": "atth3h3art0fwinter",
+    "version": 2
+  },
+  "ganondorf": {
+    "name": "Ganondorf",
+    "author": "Fish_waffle64",
+    "version": 2
+  },
+  "garfield": {
+    "name": "Garfield",
+    "author": "Fwiller",
+    "version": 2
+  },
+  "garnet": {
+    "name": "Garnet",
+    "author": "Artheau",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "garomaster": {
+    "name": "Garo Master",
+    "author": "Herowho",
+    "version": 1
+  },
+  "gbc-link": {
+    "name": "GBC Link",
+    "author": "skovacs1",
+    "version": 1
+  },
+  "geno": {
+    "name": "Geno",
+    "author": "FedoraFriday",
+    "version": 2
+  },
+  "gina_lestrade": {
+    "name": "Gina Lestrade",
+    "author": "PikminWarrior",
+    "version": 1
+  },
+  "gliitchwiitch": {
+    "name": "GliitchWiitch",
+    "author": "Ivy-IV",
+    "version": 1
+  },
+  "glove-color-link": {
+    "name": "Glove Color Link",
+    "author": "Wild Fang",
+    "version": 1
+  },
+  "go-mode": {
+    "name": "Go Mode",
+    "author": "Zero Meaning",
+    "version": 1
+  },
+  "gobli": {
+    "name": "Gobli",
+    "author": "Lantis",
+    "version": 1
+  },
+  "goemon": {
+    "name": "Goemon",
+    "author": "norskmatty",
+    "version": 1
+  },
+  "gooey": {
+    "name": "Gooey",
+    "author": "Lougaroc",
+    "version": 2
+  },
+  "goomba": {
+    "name": "Goomba",
+    "author": "SirCzah",
+    "version": 1
+  },
+  "goose": {
+    "name": "Goose",
+    "author": "Jam",
+    "version": 1
+  },
+  "graalian-noob": {
+    "name": "Graalian Noob",
+    "author": "EGamer2",
+    "version": 1
+  },
+  "grandpoobear": {
+    "name": "GrandPOOBear",
+    "author": "proximitysound",
+    "version": 2
+  },
+  "gretis": {
+    "name": "Gretis",
+    "author": "SnakeGrunger",
+    "version": 1
+  },
+  "growlithe": {
+    "name": "Growlithe",
+    "author": "Drieky",
+    "version": 2
+  },
+  "grunclestan": {
+    "name": "Gruncle Stan",
+    "author": "SirCzah",
+    "version": 1
+  },
+  "guandar": {
+    "name": "Guandar",
+    "author": "MoeChicken",
+    "version": 1
+  },
+  "guiz": {
+    "name": "Guiz",
+    "author": "GuizDP",
+    "version": 2
+  },
+  "hainz_the_blahaj": {
+    "name": "Hainz the Blahaj",
+    "author": "Nekoni_Hoozuki",
+    "version": 1
+  },
+  "hamtaro": {
+    "name": "Hamtaro",
+    "author": "NO Body the Dragon",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "hanna": {
+    "name": "Hanna",
+    "author": "Maya-Neko",
+    "version": 2
+  },
+  "hardhat_beetle": {
+    "name": "Hardhat Beetle",
+    "author": "Artheau",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "hat-kid": {
+    "name": "Hat Kid",
+    "author": "skovacs1",
+    "version": 1
+  },
+  "head-link": {
+    "name": "Head Link",
+    "author": "TarThoron",
+    "version": 1
+  },
+  "headlesslink": {
+    "name": "Headless Link",
+    "author": "kan",
+    "version": 2
+  },
+  "heem": {
+    "name": "Heem",
+    "author": "Xonmean",
+    "version": 1
+  },
+  "hello_kitty": {
+    "name": "Hello Kitty",
+    "author": "qeeen",
+    "version": 1
+  },
+  "hero-of-awakening": {
+    "name": "Hero of Awakening",
+    "author": "Vonyee",
+    "version": 2
+  },
+  "hero-of-hyrule": {
+    "name": "Hero of Hyrule",
+    "author": "Vonyee",
+    "version": 2
+  },
+  "hint_tile": {
+    "name": "Hint Tile",
+    "author": "PlaguedOne",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "hoarder-bush": {
+    "name": "Hoarder (Bush)",
+    "author": "Restomak",
+    "version": 1
+  },
+  "hoarder-pot": {
+    "name": "Hoarder (Pot)",
+    "author": "Restomak",
+    "version": 1
+  },
+  "hoarder-rock": {
+    "name": "Hoarder (Rock)",
+    "author": "Restomak",
+    "version": 1
+  },
+  "hollow-knight": {
+    "name": "Hollow Knight",
+    "author": "Chew_Terr",
+    "version": 2
+  },
+  "hollow-knight-winter": {
+    "name": "Hollow Knight (Malmo/Winter)",
+    "author": "Malmo and Atth3h3art0fwinter",
+    "version": 1
+  },
+  "homer": {
+    "name": "Homer Simpson",
+    "author": "Fwiller",
+    "version": 1
+  },
+  "hornet": {
+    "name": "Hornet",
+    "author": "Spiffy",
+    "version": 2
+  },
+  "horse": {
+    "name": "Horseman",
+    "author": "FedoraFriday",
+    "version": 1
+  },
+  "hotdog": {
+    "name": "Hotdog",
+    "author": "Xag & Tylo",
+    "version": 1
+  },
+  "hyruleknight": {
+    "name": "Hyrule Knight",
+    "author": "InTheBeef",
+    "version": 1
+  },
+  "ignignokt": {
+    "name": "Ignignokt",
+    "author": "kan",
+    "version": 3
+  },
+  "imani": {
+    "name": "Imani",
+    "author": "Bean",
+    "version": 1
+  },
+  "informant_woman": {
+    "name": "Informant Woman",
+    "author": "Herowho",
+    "version": 1
+  },
+  "inkling": {
+    "name": "Inkling",
+    "author": "RyuTech",
+    "version": 1
+  },
+  "invisibleman": {
+    "name": "Invisible Link",
+    "author": "Minnie Trethewey",
+    "version": 2
+  },
+  "isabelle": {
+    "name": "Isabelle",
+    "author": "pholyn",
+    "version": 1
+  },
+  "jack-frost": {
+    "name": "Jack Frost",
+    "author": "xypotion",
+    "version": 1
+  },
+  "jason_frudnick": {
+    "name": "Jason Frudnick",
+    "author": "Artheau",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "jasp": {
+    "name": "Jasp",
+    "author": "Chonixtu",
+    "version": 1
+  },
+  "jogurt": {
+    "name": "Jogurt",
+    "author": "Nakuri",
+    "version": 1
+  },
+  "jolteon": {
+    "name": "Jolteon",
+    "author": "Drieky",
+    "version": 1
+  },
+  "josh-triangles": {
+    "name": "JoshTriangles",
+    "author": "RaylaRabbit",
+    "version": 1
+  },
+  "juste-belmont": {
+    "name": "Juste Belmont",
+    "author": "Nolouls",
+    "version": 1
+  },
+  "juz": {
+    "name": "Juzcook",
+    "author": "FedoraFriday",
+    "version": 1
+  },
+  "kaguya": {
+    "name": "Kaguya",
+    "author": "Linlinlin",
+    "version": 1
+  },
+  "kain": {
+    "name": "Kain",
+    "author": "Chew Terr",
+    "version": 2
+  },
+  "kakyoin": {
+    "name": "Kakyoin",
+    "author": "blanketc (pearl)",
+    "version": 1
+  },
+  "katsura": {
+    "name": "Katsura",
+    "author": "atth3h3art0fwinter",
+    "version": 2
+  },
+  "kecleon": {
+    "name": "Kecleon",
+    "author": "Gylergin",
+    "version": 1
+  },
+  "kefka": {
+    "name": "Kefka",
+    "author": "Chew Terr",
+    "version": 2
+  },
+  "kenny_mccormick": {
+    "name": "Kenny McCormick",
+    "author": "Artheau",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "ketchup": {
+    "name": "Ketchup",
+    "author": "t0uchan",
+    "version": 1
+  },
+  "kholdstare": {
+    "name": "Kholdstare",
+    "author": "kan",
+    "version": 2
+  },
+  "king_gothalion": {
+    "name": "King Gothalion",
+    "author": "kickpixel",
+    "version": 1
+  },
+  "king_graham": {
+    "name": "King Graham",
+    "author": "MisterKerr",
+    "version": 2
+  },
+  "kinu": {
+    "name": "Kinu",
+    "author": "UberNooga",
+    "version": 1
+  },
+  "kira": {
+    "name": "Kira",
+    "author": "Maya Neko Comics",
+    "version": 1
+  },
+  "kirby-d3": {
+    "name": "Kirby (Dreamland 3)",
+    "author": "Plouni",
+    "version": 2
+  },
+  "kirby-meta": {
+    "name": "Kirby",
+    "author": "KHRoxas",
+    "version": 1
+  },
+  "kite": {
+    "name": "Kite",
+    "author": "scoutjd",
+    "version": 2
+  },
+  "koda": {
+    "name": "Koda",
+    "author": "Koda",
+    "version": 1
+  },
+  "koopa": {
+    "name": "Koopa",
+    "author": "Tryford",
+    "version": 1
+  },
+  "koragi": {
+    "name": "Koragi",
+    "author": "Antroyst",
+    "version": 1
+  },
+  "kore8": {
+    "name": "Kore8",
+    "author": "Skewer",
+    "version": 1
+  },
+  "korok": {
+    "name": "Korok",
+    "author": "atth3h3art0fwinter",
+    "version": 1
+  },
+  "kris": {
+    "name": "Kris",
+    "author": "nani6400",
+    "version": 1
+  },
+  "krissy": {
+    "name": "Krissy",
+    "author": "_aitchFactor",
+    "version": 1
+  },
+  "kriv": {
+    "name": "Kriv",
+    "author": "UltChimi",
+    "version": 1
+  },
+  "kromb": {
+    "name": "Kromb",
+    "author": "Nekoni_Hoozuki",
+    "version": 1
+  },
+  "lakitu": {
+    "name": "Lakitu",
+    "author": "SirCzah",
+    "version": 1
+  },
+  "lanux": {
+    "name": "Lanux",
+    "author": "Nekoni_Hoozuki",
+    "version": 1
+  },
+  "lapras": {
+    "name": "Lapras",
+    "author": "Fish_waffle64",
+    "version": 1
+  },
+  "latias": {
+    "name": "Latias",
+    "author": "WiipartyU",
+    "version": 1
+  },
+  "latios": {
+    "name": "Latios",
+    "author": "WiipartyU",
+    "version": 1
+  },
+  "leafeon": {
+    "name": "Leafeon",
+    "author": "Drieky",
+    "version": 1
+  },
+  "league-mascot": {
+    "name": "League Mascot",
+    "author": "ptrain24",
+    "version": 1
+  },
+  "leongar": {
+    "name": "Leongar",
+    "author": "Lougaroc",
+    "version": 1
+  },
+  "lest": {
+    "name": "Lest",
+    "author": "PrideToRuleEarth",
+    "version": 1
+  },
+  "lestat": {
+    "name": "Lestat",
+    "author": "Ziusudra",
+    "version": 1
+  },
+  "lily": {
+    "name": "Lily",
+    "author": "ScatlinkSean",
+    "version": 1
+  },
+  "linja": {
+    "name": "Linja",
+    "author": "Razhagal",
+    "version": 1
+  },
+  "link-redrawn": {
+    "name": "Link Redrawn",
+    "author": "Spiffy",
+    "version": 4
+  },
+  "link-z1": {
+    "name": "Link (Zelda 1)",
+    "author": "Starry Melody",
+    "version": 1
+  },
+  "linkhatcolor": {
+    "name": "Hat Color Link",
+    "author": "Damon",
+    "version": 1
+  },
+  "linktuniccolor": {
+    "name": "Tunic Color Link",
+    "author": "Damon",
+    "version": 1
+  },
+  "little-hylian": {
+    "name": "Little Hylian",
+    "author": "MM102",
+    "version": 1
+  },
+  "littlepony": {
+    "name": "Pony",
+    "author": "Botchos",
+    "version": 1
+  },
+  "locke": {
+    "name": "Locke",
+    "author": "Rose",
+    "version": 1
+  },
+  "locke_merchant": {
+    "name": "Figaro Merchant",
+    "author": "Artheau",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "lord-hoell": {
+    "name": "Lord Hoell",
+    "author": "Ochahime",
+    "version": 1
+  },
+  "lucario": {
+    "name": "Lucario",
+    "author": "Achy",
+    "version": 1
+  },
+  "lucas": {
+    "name": "Lucas",
+    "author": "Plouni",
+    "version": 1
+  },
+  "luckwurst-joe": {
+    "name": "LuckwurstJoe",
+    "author": "LuckwurstJoe/Nekoni_Hoozuki",
+    "version": 1
+  },
+  "luffy": {
+    "name": "Luffy",
+    "author": "BOtheMighty",
+    "version": 2
+  },
+  "lugia": {
+    "name": "Lugia",
+    "author": "Charmander106",
+    "version": 1
+  },
+  "luigi": {
+    "name": "Luigi",
+    "author": "Achy",
+    "version": 1
+  },
+  "lumberjack": {
+    "name": "Lumberjack",
+    "author": "norskmatty",
+    "version": 1
+  },
+  "luna-maindo": {
+    "name": "Luna Maindo",
+    "author": "IkkyLights",
+    "version": 1
+  },
+  "lycanroc": {
+    "name": "Lycanroc",
+    "author": "Lougaroc",
+    "version": 1
+  },
+  "lynea": {
+    "name": "Lynea",
+    "author": "Artimus83/Nekoni_Hoozuki",
+    "version": 1
+  },
+  "lynel-botw": {
+    "name": "Lynel (BotW)",
+    "author": "Lougaroc",
+    "version": 1
+  },
+  "mad_tears": {
+    "name": "Mad_Tears",
+    "author": "littlefatpanda",
+    "version": 1
+  },
+  "madeline": {
+    "name": "Madeline",
+    "author": "Jam",
+    "version": 1
+  },
+  "magus": {
+    "name": "Magus",
+    "author": "PlaguedOne",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "maiden": {
+    "name": "Maiden",
+    "author": "Plan",
+    "version": 1
+  },
+  "majora": {
+    "name": "Majora's Mask",
+    "author": "Dawn",
+    "version": 1
+  },
+  "mallow-cat": {
+    "name": "Mallow (Cat)",
+    "author": "FedoraFriday",
+    "version": 1
+  },
+  "mangalink": {
+    "name": "Manga Link",
+    "author": "kan",
+    "version": 3
+  },
+  "maplequeen": {
+    "name": "Maple Queen",
+    "author": "Zarby89",
+    "version": 2
+  },
+  "marin": {
+    "name": "Marin",
+    "author": "Nocturnesthesia",
+    "version": 2
+  },
+  "mario-classic": {
+    "name": "Mario (Classic)",
+    "author": "Damon",
+    "version": 2
+  },
+  "mario_tanooki": {
+    "name": "Tanooki Mario",
+    "author": "Nocturnesthesia",
+    "version": 2
+  },
+  "mariocappy": {
+    "name": "Mario and Cappy",
+    "author": "Damon",
+    "version": 1
+  },
+  "marisa": {
+    "name": "Marisa Kirisame",
+    "author": "Achy",
+    "version": 1
+  },
+  "matthias": {
+    "name": "Matthias",
+    "author": "Marcus Bolduc",
+    "version": 1
+  },
+  "meatwad": {
+    "name": "Meatwad",
+    "author": "kan",
+    "version": 2
+  },
+  "medallions": {
+    "name": "Medallions",
+    "author": "Minnie Trethewey",
+    "version": 2
+  },
+  "medli": {
+    "name": "Medli",
+    "author": "Kzinssie",
+    "version": 1
+  },
+  "megaman": {
+    "name": "Mega Man (Classic)",
+    "author": "CrebleStar",
+    "version": 1
+  },
+  "megaman-x": {
+    "name": "Megaman X",
+    "author": "PlaguedOne",
+    "version": 2,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "megaman-x2": {
+    "name": "Megaman X2",
+    "author": "PlaguedOne",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "metaknight": {
+    "name": "Meta Knight",
+    "author": "Plouni",
+    "version": 1
+  },
+  "meteion": {
+    "name": "Meteion",
+    "author": "MintToBe",
+    "version": 1
+  },
+  "metroid": {
+    "name": "Baby Metroid",
+    "author": "Jam",
+    "version": 1
+  },
+  "mew": {
+    "name": "MewLp",
+    "author": "MewLp",
+    "version": 1
+  },
+  "mike-jones": {
+    "name": "Mike Jones",
+    "author": "Fish_waffle64",
+    "version": 2
+  },
+  "milly": {
+    "name": "Milly",
+    "author": "Acmlm",
+    "version": 1
+  },
+  "mimic": {
+    "name": "Mimic",
+    "author": "Chew Terr",
+    "version": 1
+  },
+  "mimikyu": {
+    "name": "Mimikyu",
+    "author": "Plouni",
+    "version": 1
+  },
+  "minish_link": {
+    "name": "Minish Link",
+    "author": "Artheau",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "minishcaplink": {
+    "name": "Minish Cap Link",
+    "author": "InTheBeef",
+    "version": 3
+  },
+  "mipha": {
+    "name": "Mipha",
+    "author": "RippedSnorlax",
+    "version": 2
+  },
+  "missingno": {
+    "name": "missingno",
+    "author": "AAhbxsujd",
+    "version": 2
+  },
+  "moblin": {
+    "name": "Moblin",
+    "author": "Noctai_",
+    "version": 2
+  },
+  "modernlink": {
+    "name": "Modern Link",
+    "author": "RyuTech",
+    "version": 1
+  },
+  "moechicken": {
+    "name": "MoeChicken",
+    "author": "MoeChicken",
+    "version": 1
+  },
+  "momiji": {
+    "name": "Momiji Inubashiri",
+    "author": "Ardaceus",
+    "version": 1
+  },
+  "moosh": {
+    "name": "Moosh",
+    "author": "PlaguedOne",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "mouse": {
+    "name": "Mouse",
+    "author": "Malthaez",
+    "version": 1
+  },
+  "ms-paintdog": {
+    "name": "Ms. Paint Dog",
+    "author": "TehRealSalt",
+    "version": 2
+  },
+  "mushy": {
+    "name": "Power Up with Pride Mushroom",
+    "author": "Achy",
+    "version": 1
+  },
+  "navi": {
+    "name": "Navi",
+    "author": "qwertymodo",
+    "version": 1
+  },
+  "navirou": {
+    "name": "Navirou",
+    "author": "Lori",
+    "version": 3
+  },
+  "nayada": {
+    "name": "Nayada",
+    "author": "Plouni",
+    "version": 1
+  },
+  "necrosky90": {
+    "name": "Necrosky90",
+    "author": "Necrosky90",
+    "version": 1
+  },
+  "ned-flanders": {
+    "name": "Ned Flanders",
+    "author": "JJ0033LL",
+    "version": 1
+  },
+  "nekoni_hoozuki": {
+    "name": "Nekoni Hoozuki",
+    "author": "Nekoni_Hoozuki",
+    "version": 1
+  },
+  "neosad": {
+    "name": "Neosad",
+    "author": "Dr. Deadrewski",
+    "version": 2
+  },
+  "nepgear": {
+    "name": "Nepgear",
+    "author": "HoxNorf",
+    "version": 1
+  },
+  "neptune": {
+    "name": "Neptune",
+    "author": "HoxNorf",
+    "version": 1
+  },
+  "neslink": {
+    "name": "NES Link",
+    "author": "Minnie Trethewey/kan",
+    "version": 3
+  },
+  "ness": {
+    "name": "Ness",
+    "author": "Lantis",
+    "version": 2
+  },
+  "nia": {
+    "name": "Nia",
+    "author": "Mojonbo",
+    "version": 1
+  },
+  "niddraig": {
+    "name": "Niddraig",
+    "author": "Jakebob",
+    "version": 2
+  },
+  "niko": {
+    "name": "Niko",
+    "author": "ScatlinkSean",
+    "version": 1
+  },
+  "ninten": {
+    "name": "Ninten",
+    "author": "Plouni",
+    "version": 1
+  },
+  "octorok": {
+    "name": "Octorok",
+    "author": "Fire-Luigi",
+    "version": 1
+  },
+  "olde-man": {
+    "name": "Olde Man",
+    "author": "Justin",
+    "version": 1
+  },
+  "oldman": {
+    "name": "Old Man",
+    "author": "Zarby89",
+    "version": 2
+  },
+  "ori": {
+    "name": "Ori",
+    "author": "Phant",
+    "version": 2
+  },
+  "outlinelink": {
+    "name": "Outline Link",
+    "author": "VT",
+    "version": 1
+  },
+  "paper-mario": {
+    "name": "Paper Mario",
+    "author": "Fire-Luigi",
+    "version": 1
+  },
+  "parallelworldslink": {
+    "name": "Parallel Worlds Link",
+    "author": "SePH/InTheBeef",
+    "version": 1
+  },
+  "patia": {
+    "name": "Patia",
+    "author": "AaronDobbe",
+    "version": 1
+  },
+  "paul-s-woodman": {
+    "name": "Paul the Woodsman",
+    "author": "Tryford",
+    "version": 1
+  },
+  "paula": {
+    "name": "Paula",
+    "author": "Fish_waffle64",
+    "version": 1
+  },
+  "peach": {
+    "name": "Princess Peach",
+    "author": "RoPan",
+    "version": 1
+  },
+  "penguinlink": {
+    "name": "Penguin Link",
+    "author": "Fish_waffle64",
+    "version": 2
+  },
+  "pete": {
+    "name": "Pete",
+    "author": "Lantis",
+    "version": 2
+  },
+  "phoenix-wright": {
+    "name": "Phoenix Wright",
+    "author": "SnipSlum",
+    "version": 1
+  },
+  "pikachu": {
+    "name": "Pikachu",
+    "author": "t0uchan",
+    "version": 2
+  },
+  "pinkribbonlink": {
+    "name": "Pink Ribbon Link",
+    "author": "kan",
+    "version": 3
+  },
+  "piranha_plant": {
+    "name": "Piranha Plant",
+    "author": "lecremateur",
+    "version": 1
+  },
+  "plagueknight": {
+    "name": "Plague Knight",
+    "author": "Gwenegade",
+    "version": 2
+  },
+  "plouni": {
+    "name": "Plouni",
+    "author": "Plouni",
+    "version": 1
+  },
+  "poc-link": {
+    "name": "PoC Link",
+    "author": "Nolouls",
+    "version": 1
+  },
+  "pokey": {
+    "name": "Pokey",
+    "author": "kan",
+    "version": 3
+  },
+  "popoi": {
+    "name": "Popoi",
+    "author": "ItsSupercar",
+    "version": 1
+  },
+  "poppy": {
+    "name": "Poppy",
+    "author": "cbass601",
+    "version": 1
+  },
+  "porg_knight": {
+    "name": "Porg Knight",
+    "author": "PorgCollector",
+    "version": 1
+  },
+  "power-pigg": {
+    "name": "Power Pigg",
+    "author": "looking4giants",
+    "version": 1
+  },
+  "power-ranger": {
+    "name": "Power Ranger",
+    "author": "Zeta Xero",
+    "version": 1
+  },
+  "powerpuff_girl": {
+    "name": "Powerpuff Girl",
+    "author": "Gwenegade",
+    "version": 2
+  },
+  "pridelink": {
+    "name": "Pride Link",
+    "author": "proximitysound",
+    "version": 2
+  },
+  "primm": {
+    "name": "Primm",
+    "author": "Artheau",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "princess_bubblegum": {
+    "name": "Princess Bubblegum",
+    "author": "Devan2002",
+    "version": 1
+  },
+  "prof-renderer-grizzleton": {
+    "name": "Prof. Renderer Grizzleton",
+    "author": "Professor Renderer",
+    "version": 2
+  },
+  "professor": {
+    "name": "The Professor",
+    "author": "PlaguedOne",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "protogen": {
+    "name": "Protogen",
+    "author": "Purple Peak",
+    "version": 1
+  },
+  "psyduck": {
+    "name": "Psyduck",
+    "author": "skovacs1",
+    "version": 2
+  },
+  "pug": {
+    "name": "The Pug",
+    "author": "Achy",
+    "version": 1
+  },
+  "purplechest-bottle": {
+    "name": "Purple Chest",
+    "author": "Minnie Trethewey",
+    "version": 2
+  },
+  "pyro": {
+    "name": "Pyro",
+    "author": "malmo",
+    "version": 1
+  },
+  "quadbanger": {
+    "name": "QuadBanger",
+    "author": "Kai Gomez",
+    "version": 1
+  },
+  "rainbowlink": {
+    "name": "Rainbow Link",
+    "author": "kan",
+    "version": 2
+  },
+  "randi": {
+    "name": "Randi",
+    "author": "RoodyOh",
+    "version": 1
+  },
+  "rat": {
+    "name": "Rat",
+    "author": "atth3h3art0fwinter",
+    "version": 2
+  },
+  "red": {
+    "name": "Red",
+    "author": "WiipartyU",
+    "version": 1
+  },
+  "red-mage": {
+    "name": "Red Mage",
+    "author": "TheRedMage",
+    "version": 1
+  },
+  "reimu-hoxnorf": {
+    "name": "Reimu Hakurei (HoxNorf)",
+    "author": "HoxNorf",
+    "version": 2
+  },
+  "reimu-rickyofkokiri": {
+    "name": "Reimu Hakurei (RickyofKokiri)",
+    "author": "RickyofKokiri",
+    "version": 1
+  },
+  "remeer": {
+    "name": "Remeer",
+    "author": "Herowho",
+    "version": 1
+  },
+  "remus-ruldufus-black": {
+    "name": "Remus R Black",
+    "author": "The3rdX",
+    "version": 1
+  },
+  "renoko": {
+    "name": "Renoko",
+    "author": "CreatureUnknown",
+    "version": 1
+  },
+  "reverse-mails": {
+    "name": "Reverse Mail Order",
+    "author": "Wild Fang",
+    "version": 1
+  },
+  "rick": {
+    "name": "Rick",
+    "author": "Eric the Terrible/Devan 2002",
+    "version": 2
+  },
+  "robotlink": {
+    "name": "Robo-Link 9000",
+    "author": "kan",
+    "version": 2
+  },
+  "rocko": {
+    "name": "Rocko",
+    "author": "t0uchan",
+    "version": 2
+  },
+  "rocky": {
+    "name": "Rocky",
+    "author": "Charmander106",
+    "version": 1
+  },
+  "roronoa-zoro": {
+    "name": "Roronoa Zoro",
+    "author": "Drieky",
+    "version": 1
+  },
+  "rottytops": {
+    "name": "Rottytops",
+    "author": "PlaguedOne",
+    "version": 2,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "rover": {
+    "name": "Rover",
+    "author": "NO Body the Dragon",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "roykoopa": {
+    "name": "Roy Koopa",
+    "author": "Achy",
+    "version": 1
+  },
+  "rozalyndis": {
+    "name": "Rozalyndis",
+    "author": "Unfathomarble",
+    "version": 1
+  },
+  "rumia": {
+    "name": "Rumia",
+    "author": "Achy",
+    "version": 1
+  },
+  "rydia": {
+    "name": "Rydia",
+    "author": "Sho",
+    "version": 1
+  },
+  "ryu": {
+    "name": "Ryu",
+    "author": "PlaguedOne",
+    "version": 2,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "sailor-jupiter": {
+    "name": "Sailor Jupiter",
+    "author": "Sharpefern",
+    "version": 1
+  },
+  "sailor-mars": {
+    "name": "Sailor Mars",
+    "author": "Sharpefern",
+    "version": 1
+  },
+  "sailor-mercury": {
+    "name": "Sailor Mercury",
+    "author": "Sharpefern",
+    "version": 1
+  },
+  "sailor-saturn": {
+    "name": "Sailor Saturn",
+    "author": "Gwenegade",
+    "version": 1
+  },
+  "sailor-venus": {
+    "name": "Sailor Venus",
+    "author": "Sharpefern",
+    "version": 1
+  },
+  "sailormoon": {
+    "name": "Sailor Moon",
+    "author": "Gwenegade",
+    "version": 2
+  },
+  "saitama": {
+    "name": "Saitama",
+    "author": "Dabeanjelly/Ath3h3art0fwinter",
+    "version": 2
+  },
+  "samurott": {
+    "name": "Samurott",
+    "author": "Lougaroc",
+    "version": 1
+  },
+  "samus": {
+    "name": "Samus",
+    "author": "Fish_waffle64",
+    "version": 2
+  },
+  "samus-sm": {
+    "name": "Samus (Super Metroid)",
+    "author": "Ben G",
+    "version": 1
+  },
+  "samus_classic": {
+    "name": "Samus (Classic)",
+    "author": "Fish_waffle64",
+    "version": 1
+  },
+  "sans-carld": {
+    "name": "Sans (Carld923)",
+    "author": "Carld923",
+    "version": 1
+  },
+  "sans-tux": {
+    "name": "Sans (Tux_66)",
+    "author": "tux_66",
+    "version": 1
+  },
+  "santahat-link": {
+    "name": "Santa Hat Link",
+    "author": "Lexitik",
+    "version": 1
+  },
+  "santalink": {
+    "name": "Santa Link",
+    "author": "HOHOHO",
+    "version": 3
+  },
+  "saria": {
+    "name": "Saria",
+    "author": "JaidynReiman",
+    "version": 1
+  },
+  "scholar": {
+    "name": "Scholar",
+    "author": "Damon",
+    "version": 1
+  },
+  "selan": {
+    "name": "Selan",
+    "author": "atth3h3art0fwinter",
+    "version": 2
+  },
+  "sevens1ns": {
+    "name": "SevenS1ns",
+    "author": "Hroun",
+    "version": 1
+  },
+  "shade": {
+    "name": "Shade",
+    "author": "NO Body the Dragon",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "shadow": {
+    "name": "Shadow",
+    "author": "CGG Zayik",
+    "version": 1
+  },
+  "shantae": {
+    "name": "Shantae",
+    "author": "skovacs1",
+    "version": 1
+  },
+  "shiluna": {
+    "name": "Shiluna",
+    "author": "Nekoni_Hoozuki",
+    "version": 1
+  },
+  "shin": {
+    "name": "Shin",
+    "author": "Nekoni_Hoozuki",
+    "version": 1
+  },
+  "shinmyoumaru-sukuna": {
+    "name": "Shinmyoumaru Sukuna",
+    "author": "Pasta La Vista",
+    "version": 2
+  },
+  "shopkeeper-link": {
+    "name": "Shopkeeper Link",
+    "author": "mm2nescartridge",
+    "version": 1
+  },
+  "shoujo": {
+    "name": "Shoujo",
+    "author": "JephWahl",
+    "version": 1
+  },
+  "shuppet": {
+    "name": "Shuppet",
+    "author": "kan",
+    "version": 2
+  },
+  "shy-gal": {
+    "name": "Shy Gal",
+    "author": "FedoraFriday",
+    "version": 1
+  },
+  "shy-guy": {
+    "name": "Shy Guy",
+    "author": "skovacs1",
+    "version": 1
+  },
+  "sighn_waive": {
+    "name": "SighnWaive",
+    "author": "GenoCL",
+    "version": 1
+  },
+  "skunk": {
+    "name": "Skunk",
+    "author": "Hiveul",
+    "version": 1
+  },
+  "slime": {
+    "name": "Slime",
+    "author": "KamenRideDecade",
+    "version": 1
+  },
+  "slowpoke": {
+    "name": "Slowpoke",
+    "author": "Joey_Rat",
+    "version": 2
+  },
+  "snes-controller": {
+    "name": "SNES Controller",
+    "author": "cbass601",
+    "version": 2
+  },
+  "sobble": {
+    "name": "Sobble",
+    "author": "Drieky",
+    "version": 2
+  },
+  "sodacan": {
+    "name": "Soda Can",
+    "author": "Zarby89",
+    "version": 1
+  },
+  "sokka": {
+    "name": "Sokka",
+    "author": "Sharpefern",
+    "version": 1
+  },
+  "solaire": {
+    "name": "Solaire of Astora",
+    "author": "Knilip",
+    "version": 1
+  },
+  "soldiersprite": {
+    "name": "Hyrule Soldier",
+    "author": "InTheBeef",
+    "version": 1
+  },
+  "sonic": {
+    "name": "Sonic the Hedgehog",
+    "author": "Osaka",
+    "version": 1
+  },
+  "sora": {
+    "name": "Sora",
+    "author": "roxas232",
+    "version": 1
+  },
+  "sora_kh1": {
+    "name": "Sora (KH1)",
+    "author": "ScatlinkSean",
+    "version": 1
+  },
+  "spamton-g-spamton": {
+    "name": "Spamton G. Spamton",
+    "author": "Pasta La Vista",
+    "version": 1
+  },
+  "spat": {
+    "name": "Spat",
+    "author": "NO Body the Dragon",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "spikedroller": {
+    "name": "Spiked Roller",
+    "author": "PlaguedOne",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "spiritendo": {
+    "name": "Spiritendo",
+    "author": "Nekoni_Hoozuki",
+    "version": 1
+  },
+  "spongebob": {
+    "name": "Spongebob Squarepants",
+    "author": "JJ0033LL",
+    "version": 1
+  },
+  "spyro": {
+    "name": "Spyro the Dragon",
+    "author": "Drieky",
+    "version": 2
+  },
+  "squall": {
+    "name": "Squall",
+    "author": "Maessan",
+    "version": 1
+  },
+  "squiddy": {
+    "name": "Salty Squiddy",
+    "author": "Siletrea",
+    "version": 1
+  },
+  "squirrel": {
+    "name": "Squirrel",
+    "author": "Fish_waffle64",
+    "version": 1
+  },
+  "squirtle": {
+    "name": "Squirtle",
+    "author": "Numberplay",
+    "version": 1
+  },
+  "stalfos": {
+    "name": "Stalfos",
+    "author": "Artheau",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "stan": {
+    "name": "Stan",
+    "author": "kan",
+    "version": 2
+  },
+  "staticlink": {
+    "name": "Static Link",
+    "author": "kan",
+    "version": 2
+  },
+  "steamedhams": {
+    "name": "Steamed Hams",
+    "author": "AFewGoodTaters",
+    "version": 1
+  },
+  "stick_man": {
+    "name": "Stick Man",
+    "author": "skovacs1",
+    "version": 1
+  },
+  "stitch": {
+    "name": "Stitch",
+    "author": "NO_Body_The_Dragon",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "superbomb": {
+    "name": "Super Bomb",
+    "author": "Ninjakauz",
+    "version": 1
+  },
+  "superbunny": {
+    "name": "Super Bunny",
+    "author": "TheOkayGuy",
+    "version": 2
+  },
+  "supermeatboy": {
+    "name": "Super Meat Boy",
+    "author": "Achy",
+    "version": 1
+  },
+  "susie": {
+    "name": "Susie",
+    "author": "Zandra",
+    "version": 1
+  },
+  "swatchy": {
+    "name": "Swatchy",
+    "author": "Minnie Trethewey",
+    "version": 2
+  },
+  "swiper": {
+    "name": "Swiper",
+    "author": "Purple Peak",
+    "version": 2
+  },
+  "swirldrop": {
+    "name": "SwirlDrop",
+    "author": "happytoaster",
+    "version": 1
+  },
+  "tasbot": {
+    "name": "TASBot",
+    "author": "GenoCL",
+    "version": 1
+  },
+  "teatime": {
+    "name": "Tea Time",
+    "author": "SirCzah",
+    "version": 1
+  },
+  "teddiursa": {
+    "name": "Teddiursa",
+    "author": "Charmander106",
+    "version": 1
+  },
+  "terra": {
+    "name": "Terra (Esper)",
+    "author": "All-in-one Mighty",
+    "version": 1
+  },
+  "terry": {
+    "name": "Terry (Contact DS)",
+    "author": "CD-Mestay",
+    "version": 1
+  },
+  "tetra": {
+    "name": "Tetra",
+    "author": "Ferelheart",
+    "version": 1
+  },
+  "tgh": {
+    "name": "TGH",
+    "author": "Drew Wise, pizza_for_free",
+    "version": 1
+  },
+  "the-robot": {
+    "name": "The Robot",
+    "author": "The Corgi King",
+    "version": 1
+  },
+  "thief": {
+    "name": "Thief",
+    "author": "Devan2002",
+    "version": 1
+  },
+  "thinkdorm": {
+    "name": "ThinkDorm",
+    "author": "PlaguedOne",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "thomcrow": {
+    "name": "Thomcrow",
+    "author": "Thom",
+    "version": 1
+  },
+  "tile": {
+    "name": "Tile",
+    "author": "kan",
+    "version": 3
+  },
+  "tingle": {
+    "name": "Tingle",
+    "author": "Xenobond",
+    "version": 1
+  },
+  "tmnt": {
+    "name": "TMNT",
+    "author": "SirCzah",
+    "version": 1
+  },
+  "toad": {
+    "name": "Toad",
+    "author": "Zarby89",
+    "version": 2
+  },
+  "toadette": {
+    "name": "Toadette",
+    "author": "Devan2002",
+    "version": 2
+  },
+  "toadette_captain": {
+    "name": "Captain Toadette",
+    "author": "Devan2002",
+    "version": 1
+  },
+  "totem-links": {
+    "name": "TotemLinks",
+    "author": "Yotohan",
+    "version": 1
+  },
+  "treymond": {
+    "name": "Dr. Treymond Spyre Spyreson III",
+    "author": "Drieky",
+    "version": 1
+  },
+  "trogdor": {
+    "name": "Trogdor the Burninator",
+    "author": "Minnie Trethewey/kan",
+    "version": 3
+  },
+  "tueffel": {
+    "name": "Tueffel",
+    "author": "Tueffelchen",
+    "version": 1
+  },
+  "tunic": {
+    "name": "Tunic",
+    "author": "tosh",
+    "version": 2
+  },
+  "twilightprincesszelda": {
+    "name": "TP Zelda",
+    "author": "Fish_waffle64",
+    "version": 2
+  },
+  "two_faced": {
+    "name": "TwoFaced",
+    "author": "Devan2002",
+    "version": 2
+  },
+  "ty": {
+    "name": "Ty the Tasmanian Tiger",
+    "author": "Fish_waffle64",
+    "version": 1
+  },
+  "ufo-kirby": {
+    "name": "UFO Kirby",
+    "author": "PlaguedOne",
+    "version": 1,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "ultros": {
+    "name": "Ultros",
+    "author": "PlaguedOne",
+    "version": 2,
+    "note": "Not to be used for activities related to monetary gain."
+  },
+  "umbreon": {
+    "name": "Umbreon",
+    "author": "Drieky",
+    "version": 2
+  },
+  "unicorn": {
+    "name": "Unicorn",
+    "author": "Myric",
+    "version": 1
+  },
+  "valeera": {
+    "name": "Valeera",
+    "author": "Glan",
+    "version": 1
+  },
+  "vanillalink": {
+    "name": "VanillaLink",
+    "author": "Gwenegade",
+    "version": 2
+  },
+  "vaporeon": {
+    "name": "Vaporeon",
+    "author": "Aquana",
+    "version": 1
+  },
+  "vegeta": {
+    "name": "Vegeta",
+    "author": "Merciter",
+    "version": 1
+  },
+  "vera": {
+    "name": "Vera",
+    "author": "aitchFactor",
+    "version": 1
+  },
+  "vitreous": {
+    "name": "Vitreous",
+    "author": "Glan",
+    "version": 1
+  },
+  "vivi": {
+    "name": "Vivi",
+    "author": "RyuTech",
+    "version": 1
+  },
+  "vivian": {
+    "name": "Vivian",
+    "author": "SirCzah",
+    "version": 1
+  },
+  "wackerly": {
+    "name": "Wackerly",
+    "author": "Wackerly",
+    "version": 1
+  },
+  "wario": {
+    "name": "Wario",
+    "author": "Deagans",
+    "version": 1
+  },
+  "whitemage": {
+    "name": "White Mage",
+    "author": "TheRedMage",
+    "version": 1
+  },
+  "will": {
+    "name": "Will",
+    "author": "Xenobond",
+    "version": 1
+  },
+  "wolf": {
+    "name": "Wolf O' Donnell",
+    "author": "Lougaroc",
+    "version": 1
+  },
+  "wolf_link": {
+    "name": "Wolf Link (Festive)",
+    "author": "Fish/Beef-Chan",
+    "version": 1
+  },
+  "wolf_link_tp": {
+    "name": "Wolf Link (TP)",
+    "author": "Gfish59",
+    "version": 1
+  },
+  "wuzaiiii": {
+    "name": "WuZaiiii",
+    "author": "Nekoni_Hoozuki",
+    "version": 1
+  },
+  "yoshi": {
+    "name": "Yoshi",
+    "author": "Yotohan",
+    "version": 1
+  },
+  "yunica": {
+    "name": "Yunica Tovah",
+    "author": "Fish_waffle64",
+    "version": 2
+  },
+  "zagreus": {
+    "name": "Zagreus",
+    "author": "Gwenegade",
+    "version": 1
+  },
+  "zandra": {
+    "name": "Zandra",
+    "author": "ZandraVandra",
+    "version": 2
+  },
+  "zaruvyen": {
+    "name": "Zaruvyen",
+    "author": "Drieky",
+    "version": 2
+  },
+  "zebraunicorn": {
+    "name": "Zebra Unicorn",
+    "author": "Brass Man",
+    "version": 1
+  },
+  "zeck": {
+    "name": "Zeck",
+    "author": "aitchFactor",
+    "version": 3
+  },
+  "zekrom": {
+    "name": "Zekrom",
+    "author": "Lougaroc",
+    "version": 1
+  },
+  "zelda": {
+    "name": "Zelda",
+    "author": "Myriachan",
+    "version": 1
+  },
+  "zerosuitsamus": {
+    "name": "Zero Suit Samus",
+    "author": "Fish_waffle64",
+    "version": 2
+  },
+  "zora": {
+    "name": "Zora",
+    "author": "Zarby, InTheBeef",
+    "version": 2
+  }
+}
